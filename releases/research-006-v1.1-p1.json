@@ -1,0 +1,13 @@
+{
+ "study": "ai-learning-features-2026",
+ "version": "v1.1-p1",
+ "tag": "research-006-v1.1-p1",
+ "commit": "52e8fa6f112adee0fd1420ff8ac8eaa4671078c4",
+ "sums_sha256": "b443db65fbdfbe14cb7d0dba28619a11aa02da2931a5267be002e2f8d1bf8ddd",
+ "zip_name": "research-006-v1.1-p1.zip",
+ "zip_sha256": "e8d682aad79bdd05483a27fe02d097e5d9e92735fe5594b3955ce052132799ff",
+ "zip_bytes": 9831934,
+ "verifier_sha256": "f761403cd986d33d51b15874605dc2633cdb7cd890567f75f1873c7b4470cc87",
+ "released": "2026-12-12",
+ "status": "current"
+}
