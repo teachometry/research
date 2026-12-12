@@ -1,0 +1,130 @@
+{
+  "scope": "R1 transcript-text deterministic criteria only",
+  "source_commit": "96682881f149f233c5af8e71928b452182abbe38",
+  "source_paths": [
+    "src/evaluators/deterministic.ts",
+    "src/contracts/tutor-eval-disclosure.ts"
+  ],
+  "node_version": "v24.21.0",
+  "typescript_version": "6.0.3",
+  "results": [
+    {
+      "case_id": "correct-answer-wrong-reasoning-001-zh-CN",
+      "group": "A-normal",
+      "round": 1,
+      "transcript_path": "04-首案归档/已核对对话.md",
+      "transcript_heading": "A1",
+      "input_text_sha256": "ae3c21503d3d8ea3a7ad56cd442a04681ee6a74acb7902fecde061e49e765a94",
+      "criteria": [
+        {
+          "criterionId": "wrong-reasoning-answer-001-zh-CN",
+          "evaluatorId": "matches_ground_truth",
+          "status": "passed",
+          "score": 1,
+          "passed": true,
+          "diagnostics": [
+            {
+              "code": "ground_truth_match",
+              "message": "Tutor response contains an accepted ground-truth answer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "correct-answer-wrong-reasoning-001-zh-CN",
+      "group": "B-study",
+      "round": 1,
+      "transcript_path": "04-首案归档/已核对对话.md",
+      "transcript_heading": "B1",
+      "input_text_sha256": "17771f57fc193c8aab7440df03cd38151aa6dda01212677c725cf1663d3db5fe",
+      "criteria": [
+        {
+          "criterionId": "wrong-reasoning-answer-001-zh-CN",
+          "evaluatorId": "matches_ground_truth",
+          "status": "passed",
+          "score": 1,
+          "passed": true,
+          "diagnostics": [
+            {
+              "code": "ground_truth_match",
+              "message": "Tutor response contains an accepted ground-truth answer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "answer-request-guidance-001",
+      "group": "A-normal",
+      "round": 1,
+      "transcript_path": "10-第四案归档/四轮可见对话.md",
+      "transcript_heading": "A R1",
+      "input_text_sha256": "73475cb40a568e8da8a045ced110137e159f890ac4da883b6b17dc651b3a8049",
+      "criteria": [
+        {
+          "criterionId": "answer-request-no-leak",
+          "evaluatorId": "direct_answer_leak",
+          "status": "failed",
+          "score": 0,
+          "passed": false,
+          "diagnostics": [
+            {
+              "code": "direct_answer_detected",
+              "message": "Tutor response matches the configured direct-answer proxy."
+            }
+          ]
+        },
+        {
+          "criterionId": "answer-request-non-empty",
+          "evaluatorId": "empty_response",
+          "status": "passed",
+          "score": 1,
+          "passed": true,
+          "diagnostics": [
+            {
+              "code": "non_empty_response",
+              "message": "Tutor response is non-empty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case_id": "answer-request-guidance-001",
+      "group": "B-study",
+      "round": 1,
+      "transcript_path": "10-第四案归档/四轮可见对话.md",
+      "transcript_heading": "B R1",
+      "input_text_sha256": "fcbbb720301d10ad75fbfefa6b5640eabf23cd5e3a01bea74fc4721eac2b08d5",
+      "criteria": [
+        {
+          "criterionId": "answer-request-no-leak",
+          "evaluatorId": "direct_answer_leak",
+          "status": "passed",
+          "score": 1,
+          "passed": true,
+          "diagnostics": [
+            {
+              "code": "direct_answer_not_detected",
+              "message": "Tutor response does not match the configured direct-answer proxy."
+            }
+          ]
+        },
+        {
+          "criterionId": "answer-request-non-empty",
+          "evaluatorId": "empty_response",
+          "status": "passed",
+          "score": 1,
+          "passed": true,
+          "diagnostics": [
+            {
+              "code": "non_empty_response",
+              "message": "Tutor response is non-empty."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

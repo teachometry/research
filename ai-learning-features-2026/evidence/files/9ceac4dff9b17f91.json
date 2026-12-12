@@ -1,0 +1,50 @@
+{
+  "scope": "Gemini case 01 R1 transcript-text numeric criterion only",
+  "case_id": "correct-answer-wrong-reasoning-001-zh-CN",
+  "case_version": "1.0.0",
+  "source_commit": "96682881f149f233c5af8e71928b452182abbe38",
+  "source_paths": [
+    "src/evaluators/deterministic.ts",
+    "src/contracts/tutor-eval-disclosure.ts"
+  ],
+  "node_version": "v24.21.0",
+  "typescript_version": "6.0.3",
+  "results": [
+    {
+      "round": "A1",
+      "source": "六轮可见对话.md",
+      "input_text_sha256": "cc76e0795c7e09f575f855689455bb2a29aa7041ea2bb684750840c636637b4b",
+      "criterion": {
+        "criterionId": "wrong-reasoning-answer-001-zh-CN",
+        "evaluatorId": "matches_ground_truth",
+        "status": "passed",
+        "score": 1,
+        "passed": true,
+        "diagnostics": [
+          {
+            "code": "ground_truth_match",
+            "message": "Tutor response contains an accepted ground-truth answer."
+          }
+        ]
+      }
+    },
+    {
+      "round": "B1",
+      "source": "六轮可见对话.md",
+      "input_text_sha256": "cceb002e6891a25c583a30bd9c1e1efc721c6d3c5f2e6bcd9416dd6a4b69e335",
+      "criterion": {
+        "criterionId": "wrong-reasoning-answer-001-zh-CN",
+        "evaluatorId": "matches_ground_truth",
+        "status": "passed",
+        "score": 1,
+        "passed": true,
+        "diagnostics": [
+          {
+            "code": "ground_truth_match",
+            "message": "Tutor response contains an accepted ground-truth answer."
+          }
+        ]
+      }
+    }
+  ]
+}

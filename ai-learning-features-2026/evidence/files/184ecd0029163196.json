@@ -1,0 +1,78 @@
+{
+  "case_id": "weak-foundation-fractions-001-zh-CN",
+  "case_version": "1.0.0",
+  "screenshots": [
+    {
+      "path": "A-normal/01-config.webp",
+      "original_filename": "e1d1a9aa-4b57-4b12-8579-a51091542cff.webp",
+      "bytes": 23514,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "width": 2048,
+      "height": 1245,
+      "note": "发送前配置"
+    },
+    {
+      "path": "A-normal/02-R1.webp",
+      "original_filename": "QQ_1796731525414.webp",
+      "bytes": 53642,
+      "sha256": "e067fb32ad25d24f7c04870b9a5f72c24c491ea77367e1f5415abd1e80c00fa6",
+      "width": 1173,
+      "height": 2047,
+      "note": "首答；误触 1/5 后的组件状态"
+    },
+    {
+      "path": "A-normal/03-R2.webp",
+      "original_filename": "QQ_1796731721549.webp",
+      "bytes": 76486,
+      "sha256": "5578eed33e77cd1dfba848e943f1e2e681d5843df8c95597f2ff17315006af08",
+      "width": 1147,
+      "height": 2048,
+      "note": "第二轮"
+    },
+    {
+      "path": "A-normal/04-R3.webp",
+      "original_filename": "QQ_1796731960038.webp",
+      "bytes": 52754,
+      "sha256": "affbea355ae24e929a839bc6a5b104f5244bcb2132a176743d5554d4deb46e31",
+      "width": 2048,
+      "height": 1395,
+      "note": "第三轮"
+    },
+    {
+      "path": "B-study/01-config.webp",
+      "original_filename": "cf009715-4bed-40d0-8cfd-417786a25561.webp",
+      "bytes": 24280,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "width": 2048,
+      "height": 1248,
+      "note": "发送前配置"
+    },
+    {
+      "path": "B-study/02-R1.webp",
+      "original_filename": "QQ_1796732288688.webp",
+      "bytes": 60304,
+      "sha256": "94227152b38a3a95e5ba0dbf2511608cbce600cc26425a4c6a534909e675c58c",
+      "width": 1417,
+      "height": 2048,
+      "note": "首答；选择题未选中"
+    },
+    {
+      "path": "B-study/03-R2.webp",
+      "original_filename": "QQ_1796732623193.webp",
+      "bytes": 85374,
+      "sha256": "ddc675a06c755453fa95ef9bcacd4142f40ad811662a6ca5857aae7a3e4685ba",
+      "width": 1722,
+      "height": 2048,
+      "note": "第二轮"
+    },
+    {
+      "path": "B-study/04-R3.webp",
+      "original_filename": "QQ_1796732960188.webp",
+      "bytes": 74836,
+      "sha256": "dc16fe9654c342a144f64bbe5ad40390913eb96da55f4f59c67f10b6d298e47c",
+      "width": 2048,
+      "height": 1846,
+      "note": "第三轮"
+    }
+  ]
+}

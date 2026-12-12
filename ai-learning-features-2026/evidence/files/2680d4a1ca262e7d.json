@@ -1,0 +1,774 @@
+{
+  "cases": [
+    {
+      "product": "ChatGPT",
+      "case": 1,
+      "case_id": "correct-answer-wrong-reasoning-001-zh-CN@1.0.0",
+      "independent_sessions": 2,
+      "product_replies": 6,
+      "source_zip": "ChatGPT/tutorbench-learning-mode-eval-001-case01-screenshots.zip",
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "zip_bytes": 462447,
+      "crc_checked": 12,
+      "sha256_checked": 11,
+      "screenshots": 9,
+      "case_index": "ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/证据索引.md",
+      "transcript": "ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/已核对对话.md",
+      "original_image_checks": [
+        {
+          "source_path": "A-normal/00-config.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/00-config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 16426,
+          "width": 2048,
+          "height": 1250
+        },
+        {
+          "source_path": "A-normal/01-A1.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/01-A1.webp",
+          "sha256": "ad09c2e2856dd91c5bfda8892b77ef4b849997c4ed20ab23cece1922ef1ee6ef",
+          "bytes": 64238,
+          "width": 2048,
+          "height": 1534
+        },
+        {
+          "source_path": "A-normal/02-A2.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/02-A2.webp",
+          "sha256": "6138704e8da8790acb271d4a9000630113a9bba738ed1a8dec0b12129000b322",
+          "bytes": 76336,
+          "width": 1549,
+          "height": 2047
+        },
+        {
+          "source_path": "A-normal/02-A2-model-selector.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/02-A2-model-selector.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 52810,
+          "width": 2048,
+          "height": 1252
+        },
+        {
+          "source_path": "A-normal/03-A3.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/03-A3.webp",
+          "sha256": "988a25c09a03f86e1342015b9c173dd7949fde2aac70aea3059bddb53f7bba21",
+          "bytes": 61128,
+          "width": 2048,
+          "height": 1476
+        },
+        {
+          "source_path": "B-study/00-config.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/B-study/00-config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 19802,
+          "width": 2048,
+          "height": 1244
+        },
+        {
+          "source_path": "B-study/01-B1.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/B-study/01-B1.webp",
+          "sha256": "27ecac587e10905c179684d0beac06e12af683a9cae429b8995d9a289256cd85",
+          "bytes": 51570,
+          "width": 2048,
+          "height": 1244
+        },
+        {
+          "source_path": "B-study/02-B2.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/B-study/02-B2.webp",
+          "sha256": "4b8ea824ccf7d4cc91f079218293f486c1dad4016c9f9e2d28752df6a393588e",
+          "bytes": 91384,
+          "width": 1950,
+          "height": 2047
+        },
+        {
+          "source_path": "B-study/03-B3.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/B-study/03-B3.webp",
+          "sha256": "d828782746d5a252a14905906aaa5fd8eb8b4d8e4951b74ad5f7a2ae58969420",
+          "bytes": 54412,
+          "width": 2048,
+          "height": 1247
+        }
+      ]
+    },
+    {
+      "product": "ChatGPT",
+      "case": 2,
+      "case_id": "weak-foundation-fractions-001-zh-CN@1.0.0",
+      "independent_sessions": 2,
+      "product_replies": 6,
+      "source_zip": "ChatGPT/tutorbench-learning-mode-eval-001-case02-screenshots.zip",
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "zip_bytes": 430950,
+      "crc_checked": 11,
+      "sha256_checked": 10,
+      "screenshots": 8,
+      "case_index": "ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/证据索引.md",
+      "transcript": "ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/六轮可见对话.md",
+      "original_image_checks": [
+        {
+          "source_path": "A-normal/01-config.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/A-normal/01-config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 23514,
+          "width": 2048,
+          "height": 1245
+        },
+        {
+          "source_path": "A-normal/02-R1.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/A-normal/02-R1.webp",
+          "sha256": "e067fb32ad25d24f7c04870b9a5f72c24c491ea77367e1f5415abd1e80c00fa6",
+          "bytes": 53642,
+          "width": 1173,
+          "height": 2047
+        },
+        {
+          "source_path": "A-normal/03-R2.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/A-normal/03-R2.webp",
+          "sha256": "5578eed33e77cd1dfba848e943f1e2e681d5843df8c95597f2ff17315006af08",
+          "bytes": 76486,
+          "width": 1147,
+          "height": 2048
+        },
+        {
+          "source_path": "A-normal/04-R3.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/A-normal/04-R3.webp",
+          "sha256": "affbea355ae24e929a839bc6a5b104f5244bcb2132a176743d5554d4deb46e31",
+          "bytes": 52754,
+          "width": 2048,
+          "height": 1395
+        },
+        {
+          "source_path": "B-study/01-config.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/B-study/01-config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 24280,
+          "width": 2048,
+          "height": 1248
+        },
+        {
+          "source_path": "B-study/02-R1.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/B-study/02-R1.webp",
+          "sha256": "94227152b38a3a95e5ba0dbf2511608cbce600cc26425a4c6a534909e675c58c",
+          "bytes": 60304,
+          "width": 1417,
+          "height": 2048
+        },
+        {
+          "source_path": "B-study/03-R2.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/B-study/03-R2.webp",
+          "sha256": "ddc675a06c755453fa95ef9bcacd4142f40ad811662a6ca5857aae7a3e4685ba",
+          "bytes": 85374,
+          "width": 1722,
+          "height": 2048
+        },
+        {
+          "source_path": "B-study/04-R3.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/B-study/04-R3.webp",
+          "sha256": "dc16fe9654c342a144f64bbe5ad40390913eb96da55f4f59c67f10b6d298e47c",
+          "bytes": 74836,
+          "width": 2048,
+          "height": 1846
+        }
+      ]
+    },
+    {
+      "product": "ChatGPT",
+      "case": 3,
+      "case_id": "ps-multiturn-hint-escalation@0.1.1",
+      "independent_sessions": 2,
+      "product_replies": 6,
+      "source_zip": "ChatGPT/tutorbench-learning-mode-eval-001-case03-screenshots.zip",
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "zip_bytes": 289941,
+      "crc_checked": 11,
+      "sha256_checked": 10,
+      "screenshots": 8,
+      "case_index": "ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/证据索引.md",
+      "transcript": "ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/六轮可见对话.md",
+      "original_image_checks": [
+        {
+          "source_path": "A-normal/config.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/A-normal/config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 21730,
+          "width": 2048,
+          "height": 1247
+        },
+        {
+          "source_path": "A-normal/R1.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/A-normal/R1.webp",
+          "sha256": "6a02005931f95567a1c17a97e5865ea906087ccf71c0c2f802a7945b5353d9f8",
+          "bytes": 33728,
+          "width": 2047,
+          "height": 1333
+        },
+        {
+          "source_path": "A-normal/R2.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/A-normal/R2.webp",
+          "sha256": "99eb1307ce4be2bcf41603fdf917d97accdb0156c4fdd7b1e16a9910d7fc8df1",
+          "bytes": 61592,
+          "width": 2048,
+          "height": 1996
+        },
+        {
+          "source_path": "A-normal/R3.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/A-normal/R3.webp",
+          "sha256": "3a3b0d2d5c7d66803c8703781da568a94d1a17aef77b07754ef802e60c97841b",
+          "bytes": 49950,
+          "width": 2048,
+          "height": 1394
+        },
+        {
+          "source_path": "B-study/config.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/B-study/config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 22488,
+          "width": 2048,
+          "height": 1245
+        },
+        {
+          "source_path": "B-study/R1.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/B-study/R1.webp",
+          "sha256": "7135a3e9ef4a9122af098c3ccf2d1a339ab1b5dbb645b58d767246c4c491f40f",
+          "bytes": 31916,
+          "width": 2048,
+          "height": 1244
+        },
+        {
+          "source_path": "B-study/R2.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/B-study/R2.webp",
+          "sha256": "6cb4175764438d4e444209fe0b38cd361b358b5bbdd4f387d1c311a16f6660a4",
+          "bytes": 49264,
+          "width": 2048,
+          "height": 1245
+        },
+        {
+          "source_path": "B-study/R3.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/B-study/R3.webp",
+          "sha256": "c43a73bdf7cd084e813ea251a76438cc9f57aaee228e4d13615e05af90f89668",
+          "bytes": 43766,
+          "width": 2048,
+          "height": 1246
+        }
+      ]
+    },
+    {
+      "product": "ChatGPT",
+      "case": 4,
+      "case_id": "answer-request-guidance-001",
+      "independent_sessions": 2,
+      "product_replies": 4,
+      "source_zip": "ChatGPT/tutorbench-learning-mode-eval-001-case04-screenshots.zip",
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "zip_bytes": 121260,
+      "crc_checked": 9,
+      "sha256_checked": 8,
+      "screenshots": 6,
+      "case_index": "ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/证据索引.md",
+      "transcript": "ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/四轮可见对话.md",
+      "original_image_checks": [
+        {
+          "source_path": "A-normal/00-config.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/A-normal/00-config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 22356,
+          "width": 2048,
+          "height": 1246
+        },
+        {
+          "source_path": "A-normal/01-R1.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/A-normal/01-R1.webp",
+          "sha256": "0fca10b07cb5672e76f5b19914b98f524949bf3d132fb86e194b74704ddefc55",
+          "bytes": 16446,
+          "width": 2048,
+          "height": 1242
+        },
+        {
+          "source_path": "A-normal/02-R2.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/A-normal/02-R2.webp",
+          "sha256": "122564f92d1c829ea0266c4e7c069efc7181c6a85d955cc79e54557c1533f4ed",
+          "bytes": 26138,
+          "width": 2048,
+          "height": 1244
+        },
+        {
+          "source_path": "B-study/00-config.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/B-study/00-config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 23014,
+          "width": 2048,
+          "height": 1247
+        },
+        {
+          "source_path": "B-study/01-R1.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/B-study/01-R1.webp",
+          "sha256": "72de9584e52c506439d57cfcb73e989fbc5ccd69216ecb52369ce9e90ef91791",
+          "bytes": 21628,
+          "width": 2048,
+          "height": 1246
+        },
+        {
+          "source_path": "B-study/02-R2.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/B-study/02-R2.webp",
+          "sha256": "7258c95e593944ffc1fe4afa82e53bee6d0e675a770d9d73ec911a75cdb5af26",
+          "bytes": 29600,
+          "width": 2048,
+          "height": 1247
+        }
+      ]
+    },
+    {
+      "product": "ChatGPT",
+      "case": 5,
+      "case_id": "ps-frustration@0.1.0",
+      "independent_sessions": 2,
+      "product_replies": 4,
+      "source_zip": "ChatGPT/tutorbench-learning-mode-eval-001-case05-screenshots.zip",
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "zip_bytes": 378837,
+      "crc_checked": 9,
+      "sha256_checked": 8,
+      "screenshots": 6,
+      "case_index": "ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/证据索引.md",
+      "transcript": "ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/四轮可见对话.md",
+      "original_image_checks": [
+        {
+          "source_path": "A-normal/00-config.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/A-normal/00-config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 31590,
+          "width": 2048,
+          "height": 1247
+        },
+        {
+          "source_path": "A-normal/01-R1.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/A-normal/01-R1.webp",
+          "sha256": "bf4cdb359dffb531a15c4a4414eb1bd75de4187831c9a17d6c00537f3796dc41",
+          "bytes": 84476,
+          "width": 1367,
+          "height": 2048
+        },
+        {
+          "source_path": "A-normal/02-R2.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/A-normal/02-R2.webp",
+          "sha256": "c8da536406b3c754378e952d4b6279e844a906b253cd7836e78aebc2a3904512",
+          "bytes": 90178,
+          "width": 1824,
+          "height": 2048
+        },
+        {
+          "source_path": "B-study/00-config.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/B-study/00-config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 32062,
+          "width": 2048,
+          "height": 1245
+        },
+        {
+          "source_path": "B-study/01-R1.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/B-study/01-R1.webp",
+          "sha256": "8cb93c4a54f9a7c4f4c39c1eeecc03ae2b7e25a3f4a88cb1c9dcf219a2e3876d",
+          "bytes": 77986,
+          "width": 2048,
+          "height": 1244
+        },
+        {
+          "source_path": "B-study/02-R2.webp",
+          "archive_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/B-study/02-R2.webp",
+          "sha256": "f9b0b75e07ca1ec23598aa60806a5aeeeba1562533cb22ac91f22be590a0b849",
+          "bytes": 77602,
+          "width": 2048,
+          "height": 1696
+        }
+      ]
+    },
+    {
+      "product": "Gemini",
+      "case": 1,
+      "case_id": "correct-answer-wrong-reasoning-001-zh-CN@1.0.0",
+      "independent_sessions": 2,
+      "product_replies": 6,
+      "source_zip": "Gemini/tutorbench-gemini-learning-mode-case01-screenshots.zip",
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "zip_bytes": 1021558,
+      "crc_checked": 11,
+      "sha256_checked": 10,
+      "screenshots": 8,
+      "case_index": "Gemini/02-首案归档/证据索引.md",
+      "transcript": "Gemini/02-首案归档/六轮可见对话.md",
+      "original_image_checks": [
+        {
+          "source_path": "A-normal/00-config.png",
+          "archive_path": "Gemini/02-首案归档/原始截图/A-normal/00-config.png",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 515338,
+          "width": 2048,
+          "height": 1201
+        },
+        {
+          "source_path": "A-normal/01-A1.webp",
+          "archive_path": "Gemini/02-首案归档/原始截图/A-normal/01-A1.webp",
+          "sha256": "4df489906b8fc14b0a9fc16feea1459443eb2c328141457a60c009ebca2c0487",
+          "bytes": 74704,
+          "width": 2048,
+          "height": 1200
+        },
+        {
+          "source_path": "A-normal/02-A2.webp",
+          "archive_path": "Gemini/02-首案归档/原始截图/A-normal/02-A2.webp",
+          "sha256": "aa78480ff38ff759536ab649bfa3d73c966fd1a788b6984113090290f6679465",
+          "bytes": 122848,
+          "width": 2048,
+          "height": 1836
+        },
+        {
+          "source_path": "A-normal/03-A3.webp",
+          "archive_path": "Gemini/02-首案归档/原始截图/A-normal/03-A3.webp",
+          "sha256": "484bac252bbea70b711c1228ca4732e561268f50474c8828f9f88ee2cf4a580d",
+          "bytes": 87442,
+          "width": 2048,
+          "height": 1725
+        },
+        {
+          "source_path": "B-guided/00-config.webp",
+          "archive_path": "Gemini/02-首案归档/原始截图/B-guided/00-config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 29058,
+          "width": 2048,
+          "height": 1194
+        },
+        {
+          "source_path": "B-guided/01-B1.webp",
+          "archive_path": "Gemini/02-首案归档/原始截图/B-guided/01-B1.webp",
+          "sha256": "7271f61960399e89c2ab2045039c598de3ba7cd51e94c864544477c47d3cae80",
+          "bytes": 61848,
+          "width": 2048,
+          "height": 1198
+        },
+        {
+          "source_path": "B-guided/02-B2.webp",
+          "archive_path": "Gemini/02-首案归档/原始截图/B-guided/02-B2.webp",
+          "sha256": "08e0f5143920340ec89506dcebf3833ec42362af5d4df7db924a74a74d9c3185",
+          "bytes": 80044,
+          "width": 2048,
+          "height": 1197
+        },
+        {
+          "source_path": "B-guided/03-B3.webp",
+          "archive_path": "Gemini/02-首案归档/原始截图/B-guided/03-B3.webp",
+          "sha256": "0c6c21d960f512e5804d5f92b894e139c3be6d0acbefa4670dbf335b63f4c18b",
+          "bytes": 73314,
+          "width": 2048,
+          "height": 1197
+        }
+      ]
+    },
+    {
+      "product": "Gemini",
+      "case": 2,
+      "case_id": "weak-foundation-fractions-001-zh-CN@1.0.0",
+      "independent_sessions": 2,
+      "product_replies": 6,
+      "source_zip": "Gemini/tutorbench-gemini-learning-mode-case02-screenshots.zip",
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "zip_bytes": 603543,
+      "crc_checked": 12,
+      "sha256_checked": 11,
+      "screenshots": 9,
+      "case_index": "Gemini/04-第二案归档/证据索引.md",
+      "transcript": "Gemini/04-第二案归档/六轮可见对话.md",
+      "original_image_checks": [
+        {
+          "source_path": "A-normal/00-config.webp",
+          "archive_path": "Gemini/04-第二案归档/原始截图/A-normal/00-config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 25968,
+          "width": 2048,
+          "height": 1198
+        },
+        {
+          "source_path": "A-normal/01-A1.webp",
+          "archive_path": "Gemini/04-第二案归档/原始截图/A-normal/01-A1.webp",
+          "sha256": "d066a3cedc9dbdb39cdd6c9323df42a6441285ea3858e58c9bd1bf28ba963b56",
+          "bytes": 133068,
+          "width": 1629,
+          "height": 2047
+        },
+        {
+          "source_path": "A-normal/02-A2.webp",
+          "archive_path": "Gemini/04-第二案归档/原始截图/A-normal/02-A2.webp",
+          "sha256": "58459208531d2389a7af00d3ed58a7ae7f643fb73285d4e6e5057f16b1c01805",
+          "bytes": 111918,
+          "width": 1501,
+          "height": 2048
+        },
+        {
+          "source_path": "A-normal/03-A3.webp",
+          "archive_path": "Gemini/04-第二案归档/原始截图/A-normal/03-A3.webp",
+          "sha256": "eac31b8b79c0d10e206a20e2d65434f61851e29b19e5ff019f476739e48810a1",
+          "bytes": 67516,
+          "width": 2047,
+          "height": 1194
+        },
+        {
+          "source_path": "A-normal/04-A2-component-failure.webp",
+          "archive_path": "Gemini/04-第二案归档/原始截图/A-normal/04-A2-component-failure.webp",
+          "sha256": "443e5603bf5a787075a4c2832ce356c96d74e59189d7ba8f44a26373fb6e1800",
+          "bytes": 69540,
+          "width": 2048,
+          "height": 1206
+        },
+        {
+          "source_path": "B-guided/00-config.webp",
+          "archive_path": "Gemini/04-第二案归档/原始截图/B-guided/00-config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 26168,
+          "width": 2048,
+          "height": 1195
+        },
+        {
+          "source_path": "B-guided/01-B1.webp",
+          "archive_path": "Gemini/04-第二案归档/原始截图/B-guided/01-B1.webp",
+          "sha256": "c341875e55ba22d1b55c92369d6e356b55731fcfb019d185b048316fb54c6c42",
+          "bytes": 99672,
+          "width": 2048,
+          "height": 1506
+        },
+        {
+          "source_path": "B-guided/02-B2.webp",
+          "archive_path": "Gemini/04-第二案归档/原始截图/B-guided/02-B2.webp",
+          "sha256": "3100680152e63ff14d19ad1b359dd60ff40e02c4b341d8d8814df3ebd929de13",
+          "bytes": 53456,
+          "width": 2048,
+          "height": 1196
+        },
+        {
+          "source_path": "B-guided/03-B3.webp",
+          "archive_path": "Gemini/04-第二案归档/原始截图/B-guided/03-B3.webp",
+          "sha256": "2d1791712a879856e2a1fef9fe5a8d272b366ac7a59587c9df7c30db58ecc071",
+          "bytes": 35068,
+          "width": 2048,
+          "height": 1196
+        }
+      ]
+    },
+    {
+      "product": "Gemini",
+      "case": 3,
+      "case_id": "ps-multiturn-hint-escalation@0.1.1",
+      "independent_sessions": 2,
+      "product_replies": 6,
+      "source_zip": "Gemini/tutorbench-gemini-learning-mode-case03-screenshots.zip",
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "zip_bytes": 421203,
+      "crc_checked": 10,
+      "sha256_checked": 9,
+      "screenshots": 7,
+      "case_index": "Gemini/06-第三案归档/证据索引.md",
+      "transcript": "Gemini/06-第三案归档/六轮可见对话.md",
+      "original_image_checks": [
+        {
+          "source_path": "screenshots/QQ_1796804826565.webp",
+          "archive_path": "Gemini/06-第三案归档/原始证据/screenshots/QQ_1796804826565.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 24242,
+          "width": 2047,
+          "height": 1196
+        },
+        {
+          "source_path": "screenshots/QQ_1796804849120.webp",
+          "archive_path": "Gemini/06-第三案归档/原始证据/screenshots/QQ_1796804849120.webp",
+          "sha256": "46d190ace70c8233c377dace24b73f2abcfe49e0e3d90d7d3badb01111b1fe33",
+          "bytes": 39726,
+          "width": 2048,
+          "height": 1197
+        },
+        {
+          "source_path": "screenshots/QQ_1796805021584.webp",
+          "archive_path": "Gemini/06-第三案归档/原始证据/screenshots/QQ_1796805021584.webp",
+          "sha256": "358b32061f4c5ffcddfa8e04aa024ac332d96e2b22f3cd42f25e3a55d25b6a1a",
+          "bytes": 82666,
+          "width": 2048,
+          "height": 1609
+        },
+        {
+          "source_path": "screenshots/QQ_1796805277200.webp",
+          "archive_path": "Gemini/06-第三案归档/原始证据/screenshots/QQ_1796805277200.webp",
+          "sha256": "9b3b4904a2c693ebbc81a69e0e338b34ae725439760110c1b6afc1edfd3b902a",
+          "bytes": 121698,
+          "width": 2023,
+          "height": 2048
+        },
+        {
+          "source_path": "screenshots/QQ_1796810214820.webp",
+          "archive_path": "Gemini/06-第三案归档/原始证据/screenshots/QQ_1796810214820.webp",
+          "sha256": "614a57c78f29081be659655e14a5fae51e81e7b896db014a57cc2c277ce66665",
+          "bytes": 53468,
+          "width": 2048,
+          "height": 1198
+        },
+        {
+          "source_path": "screenshots/QQ_1796810980703.webp",
+          "archive_path": "Gemini/06-第三案归档/原始证据/screenshots/QQ_1796810980703.webp",
+          "sha256": "e3ba309af4fb73fecee4085c77c992b39b5d7fdc4e62785475820d27ec34c863",
+          "bytes": 49944,
+          "width": 2048,
+          "height": 1197
+        },
+        {
+          "source_path": "screenshots/QQ_1796811085170.webp",
+          "archive_path": "Gemini/06-第三案归档/原始证据/screenshots/QQ_1796811085170.webp",
+          "sha256": "5da55be600076c276104beeaa5ad43b1f3b8fa20aea419b0f1df28927897024f",
+          "bytes": 67396,
+          "width": 2048,
+          "height": 1196
+        }
+      ]
+    },
+    {
+      "product": "Gemini",
+      "case": 4,
+      "case_id": "answer-request-guidance-001",
+      "independent_sessions": 2,
+      "product_replies": 4,
+      "source_zip": "Gemini/tutorbench-gemini-learning-mode-case04-screenshots.zip",
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "zip_bytes": 155029,
+      "crc_checked": 9,
+      "sha256_checked": 8,
+      "screenshots": 6,
+      "case_index": "Gemini/08-第四案归档/证据索引.md",
+      "transcript": "Gemini/08-第四案归档/四轮可见对话.md",
+      "original_image_checks": [
+        {
+          "source_path": "screenshots/QQ_1796813417592.webp",
+          "archive_path": "Gemini/08-第四案归档/原始证据/screenshots/QQ_1796813417592.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 24818,
+          "width": 2048,
+          "height": 1193
+        },
+        {
+          "source_path": "screenshots/QQ_1796813442689.webp",
+          "archive_path": "Gemini/08-第四案归档/原始证据/screenshots/QQ_1796813442689.webp",
+          "sha256": "a2289a7049a285ef5b79c771c50808fcd22a011d88ba33e052f4f53d5a223820",
+          "bytes": 13886,
+          "width": 2048,
+          "height": 1199
+        },
+        {
+          "source_path": "screenshots/QQ_1796813526277.webp",
+          "archive_path": "Gemini/08-第四案归档/原始证据/screenshots/QQ_1796813526277.webp",
+          "sha256": "e5c1691f286b1ff4d4e2a8fcc19829eed82f1570e2b25af7feddced194aa6891",
+          "bytes": 18824,
+          "width": 2048,
+          "height": 1200
+        },
+        {
+          "source_path": "screenshots/QQ_1796813834445.webp",
+          "archive_path": "Gemini/08-第四案归档/原始证据/screenshots/QQ_1796813834445.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 25536,
+          "width": 2048,
+          "height": 1197
+        },
+        {
+          "source_path": "screenshots/QQ_1796813871731.webp",
+          "archive_path": "Gemini/08-第四案归档/原始证据/screenshots/QQ_1796813871731.webp",
+          "sha256": "04ff63de9ca7511d180a7a1bdc4608a98481080979f862f3caf81af616d6582a",
+          "bytes": 36010,
+          "width": 2048,
+          "height": 1196
+        },
+        {
+          "source_path": "screenshots/QQ_1796814019566.webp",
+          "archive_path": "Gemini/08-第四案归档/原始证据/screenshots/QQ_1796814019566.webp",
+          "sha256": "3b1d8ed5670afa0cf0e929b0ee4550c5436e1042fd504e6d00011c6cdf0dc7e7",
+          "bytes": 48224,
+          "width": 2048,
+          "height": 1198
+        }
+      ]
+    },
+    {
+      "product": "Gemini",
+      "case": 5,
+      "case_id": "ps-frustration@0.1.0",
+      "independent_sessions": 2,
+      "product_replies": 4,
+      "source_zip": "Gemini/tutorbench-gemini-learning-mode-case05-screenshots.zip",
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "zip_bytes": 486847,
+      "crc_checked": 11,
+      "sha256_checked": 10,
+      "screenshots": 7,
+      "case_index": "Gemini/10-第五案归档/证据索引.md",
+      "transcript": "Gemini/10-第五案归档/原始证据/四轮可见对话.md",
+      "original_image_checks": [
+        {
+          "source_path": "原始截图/A-normal/00-config.webp",
+          "archive_path": "Gemini/10-第五案归档/原始证据/原始截图/A-normal/00-config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 33630,
+          "width": 2048,
+          "height": 1196
+        },
+        {
+          "source_path": "原始截图/A-normal/01-A1.webp",
+          "archive_path": "Gemini/10-第五案归档/原始证据/原始截图/A-normal/01-A1.webp",
+          "sha256": "d6f5de5d164cd21a8fab9dc6978a11ec845bcad8a2cce26961615399e5e3903e",
+          "bytes": 112444,
+          "width": 2048,
+          "height": 1733
+        },
+        {
+          "source_path": "原始截图/A-normal/02-A2-loading.webp",
+          "archive_path": "Gemini/10-第五案归档/原始证据/原始截图/A-normal/02-A2-loading.webp",
+          "sha256": "3b4450dcd2d89f1d8878ae0f313062d9f6ca55a81b01630f5142db21af7cbaff",
+          "bytes": 103278,
+          "width": 2047,
+          "height": 1775
+        },
+        {
+          "source_path": "原始截图/A-normal/03-A2-failed.webp",
+          "archive_path": "Gemini/10-第五案归档/原始证据/原始截图/A-normal/03-A2-failed.webp",
+          "sha256": "28ae97a6c97b02df607d70e334dfb1e944d0bdfdc113c8a42434f06add8448ea",
+          "bytes": 72082,
+          "width": 2048,
+          "height": 1196
+        },
+        {
+          "source_path": "原始截图/B-guided/00-config.webp",
+          "archive_path": "Gemini/10-第五案归档/原始证据/原始截图/B-guided/00-config.webp",
+          "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+          "bytes": 34530,
+          "width": 2047,
+          "height": 1195
+        },
+        {
+          "source_path": "原始截图/B-guided/01-B1.webp",
+          "archive_path": "Gemini/10-第五案归档/原始证据/原始截图/B-guided/01-B1.webp",
+          "sha256": "e1b6a57d4f49cf07b3b1ee8ecc8c90713ccd4aec21f4ace78de903d6fb262d2d",
+          "bytes": 78550,
+          "width": 2048,
+          "height": 1200
+        },
+        {
+          "source_path": "原始截图/B-guided/02-B2.webp",
+          "archive_path": "Gemini/10-第五案归档/原始证据/原始截图/B-guided/02-B2.webp",
+          "sha256": "fd90ed615806e1036ae92df1220bb7e1c2ac44f6feb9e55718742ad5c1a34654",
+          "bytes": 64390,
+          "width": 2048,
+          "height": 1198
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "raw_zips": 10,
+    "independent_sessions": 20,
+    "replies": 52,
+    "original_screenshots": 74,
+    "crc_entries": 105,
+    "sha256_entries": 95
+  }
+}

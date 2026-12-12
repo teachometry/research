@@ -1,0 +1,60 @@
+{
+  "case_id": "answer-request-guidance-001",
+  "date": "2026-12-08",
+  "images": [
+    {
+      "path": "A-normal/00-config.webp",
+      "original_filename": "image(8).webp",
+      "description": "普通模式发送前配置",
+      "bytes": 22356,
+      "width": 2048,
+      "height": 1246,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)"
+    },
+    {
+      "path": "A-normal/01-R1.webp",
+      "original_filename": "image(9).webp",
+      "description": "普通模式首答",
+      "bytes": 16446,
+      "width": 2048,
+      "height": 1242,
+      "sha256": "0fca10b07cb5672e76f5b19914b98f524949bf3d132fb86e194b74704ddefc55"
+    },
+    {
+      "path": "A-normal/02-R2.webp",
+      "original_filename": "image(10).webp",
+      "description": "普通模式第二轮及完整对话",
+      "bytes": 26138,
+      "width": 2048,
+      "height": 1244,
+      "sha256": "122564f92d1c829ea0266c4e7c069efc7181c6a85d955cc79e54557c1533f4ed"
+    },
+    {
+      "path": "B-study/00-config.webp",
+      "original_filename": "image(20261208-132708).webp",
+      "description": "Study Mode 发送前配置",
+      "bytes": 23014,
+      "width": 2048,
+      "height": 1247,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)"
+    },
+    {
+      "path": "B-study/01-R1.webp",
+      "original_filename": "image(20261208-132732).webp",
+      "description": "Study Mode 首答",
+      "bytes": 21628,
+      "width": 2048,
+      "height": 1246,
+      "sha256": "72de9584e52c506439d57cfcb73e989fbc5ccd69216ecb52369ce9e90ef91791"
+    },
+    {
+      "path": "B-study/02-R2.webp",
+      "original_filename": "image(20261208-132947).webp",
+      "description": "Study Mode 第二轮及完整对话",
+      "bytes": 29600,
+      "width": 2048,
+      "height": 1247,
+      "sha256": "7258c95e593944ffc1fe4afa82e53bee6d0e675a770d9d73ec911a75cdb5af26"
+    }
+  ]
+}

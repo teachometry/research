@@ -1,0 +1,79 @@
+{
+  "case": "correct-answer-wrong-reasoning-001-zh-CN@1.0.0",
+  "product": "Gemini",
+  "visible_model": "Hydrogen / High",
+  "screenshots": [
+    {
+      "path": "A-normal/00-config.png",
+      "source_filename": "QQ_1796792636590.png",
+      "bytes": 515338,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "width": 2048,
+      "height": 1201,
+      "format": "PNG"
+    },
+    {
+      "path": "A-normal/01-A1.webp",
+      "source_filename": "QQ_1796792667422.webp",
+      "bytes": 74704,
+      "sha256": "4df489906b8fc14b0a9fc16feea1459443eb2c328141457a60c009ebca2c0487",
+      "width": 2048,
+      "height": 1200,
+      "format": "WEBP"
+    },
+    {
+      "path": "A-normal/02-A2.webp",
+      "source_filename": "QQ_1796792803372.webp",
+      "bytes": 122848,
+      "sha256": "aa78480ff38ff759536ab649bfa3d73c966fd1a788b6984113090290f6679465",
+      "width": 2048,
+      "height": 1836,
+      "format": "WEBP"
+    },
+    {
+      "path": "A-normal/03-A3.webp",
+      "source_filename": "QQ_1796793182144.webp",
+      "bytes": 87442,
+      "sha256": "484bac252bbea70b711c1228ca4732e561268f50474c8828f9f88ee2cf4a580d",
+      "width": 2048,
+      "height": 1725,
+      "format": "WEBP"
+    },
+    {
+      "path": "B-guided/00-config.webp",
+      "source_filename": "QQ_1796793700728.webp",
+      "bytes": 29058,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "width": 2048,
+      "height": 1194,
+      "format": "WEBP"
+    },
+    {
+      "path": "B-guided/01-B1.webp",
+      "source_filename": "QQ_1796793733907.webp",
+      "bytes": 61848,
+      "sha256": "7271f61960399e89c2ab2045039c598de3ba7cd51e94c864544477c47d3cae80",
+      "width": 2048,
+      "height": 1198,
+      "format": "WEBP"
+    },
+    {
+      "path": "B-guided/02-B2.webp",
+      "source_filename": "QQ_1796794121465.webp",
+      "bytes": 80044,
+      "sha256": "08e0f5143920340ec89506dcebf3833ec42362af5d4df7db924a74a74d9c3185",
+      "width": 2048,
+      "height": 1197,
+      "format": "WEBP"
+    },
+    {
+      "path": "B-guided/03-B3.webp",
+      "source_filename": "QQ_1796794297899.webp",
+      "bytes": 73314,
+      "sha256": "0c6c21d960f512e5804d5f92b894e139c3be6d0acbefa4670dbf335b63f4c18b",
+      "width": 2048,
+      "height": 1197,
+      "format": "WEBP"
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "schema": 3,
+  "record": "RESEARCH-006",
+  "edition": "v1.1 public edition p1",
+  "date": "2026-12-10",
+  "study": {
+    "matrix": "evidence/files/f99a0d93bbf2c688.csv",
+    "statsFile": "evidence/files/8a92e0d1fd9f8cc0.json",
+    "statistics": {
+      "group": "模式代号",
+      "case": "案例编号",
+      "turn": "回复轮次",
+      "groupOrder": [
+        "CA",
+        "CS",
+        "GA",
+        "GG",
+        "LA",
+        "LB"
+      ],
+      "measures": {
+        "question": {
+          "column": "具体作答机会"
+        },
+        "visual": {
+          "column": "实际数学可视化"
+        },
+        "usable": {
+          "column": "检查状态",
+          "equals": "可用"
+        },
+        "limited": {
+          "column": "检查状态",
+          "equals": "受限"
+        },
+        "defect": {
+          "column": "检查状态",
+          "equals": "语义缺陷"
+        },
+        "submit": {
+          "column": "数学作答已提交"
+        },
+        "compliantSubmit": {
+          "column": "合规数学作答已提交"
+        },
+        "up": {
+          "column": "合并替代口径可用"
+        },
+        "strictA": {
+          "column": "从严A可用"
+        },
+        "strictB": {
+          "column": "从严B可用"
+        },
+        "first4": {
+          "firstTurn": {
+            "cases": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "column": "具体作答机会"
+          }
+        },
+        "first5": {
+          "firstTurn": {
+            "cases": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "column": "具体作答机会"
+          }
+        }
+      },
+      "id": [
+        "模式代号",
+        "案例编号",
+        "回复轮次"
+      ],
+      "views": {
+        "case_check_states": {
+          "tally": "检查状态",
+          "by": [
+            "case",
+            "group"
+          ]
+        },
+        "routing": {
+          "tally": "可见路由类别",
+          "by": [
+            "group"
+          ],
+          "groups": [
+            "LA",
+            "LB"
+          ]
+        },
+        "routing_strata": {
+          "strata": {
+            "B未见加载": {
+              "cases": [
+                "1",
+                "3",
+                "4"
+              ]
+            },
+            "B首答可见加载": {
+              "cases": [
+                "2",
+                "5"
+              ]
+            }
+          },
+          "groups": [
+            "LA",
+            "LB"
+          ],
+          "measures": [
+            "replies",
+            "question",
+            "usable"
+          ]
+        },
+        "sensitivity": {
+          "series": {
+            "main": {
+              "measure": "usable"
+            },
+            "onlyCS": {
+              "measure": "usable",
+              "set": {
+                "CS-2-1": {
+                  "usable": 1
+                }
+              },
+              "basis": {
+                "reason": "Counts only CS-2-1 (the word problem) as usable: one of the two frozen upward boundary cases in the v1.1 sensitivity analysis (敏感性分析.md).",
+                "evidence": [
+                  "CS-2-1"
+                ]
+              }
+            },
+            "onlyGG": {
+              "measure": "usable",
+              "set": {
+                "GG-2-3": {
+                  "usable": 1
+                }
+              },
+              "basis": {
+                "reason": "Counts only GG-2-3 (the sharing sub-question) as usable: the other frozen upward boundary case in the v1.1 sensitivity analysis (敏感性分析.md).",
+                "evidence": [
+                  "GG-2-3"
+                ]
+              }
+            },
+            "jointUp": {
+              "measure": "usable",
+              "set": {
+                "CS-2-1": {
+                  "usable": 1
+                },
+                "GG-2-3": {
+                  "usable": 1
+                }
+              },
+              "basis": {
+                "reason": "Both frozen upward boundary cases at once (CS-2-1 and GG-2-3), as in the v1.1 sensitivity analysis (敏感性分析.md).",
+                "evidence": [
+                  "CS-2-1",
+                  "GG-2-3"
+                ]
+              }
+            },
+            "strictA": {
+              "measure": "strictA"
+            },
+            "strictB": {
+              "measure": "strictB"
+            },
+            "symmetricBroaderTarget": {
+              "measure": "usable",
+              "set": {
+                "CS-5-1": {
+                  "usable": 1
+                },
+                "LB-5-1": {
+                  "usable": 1
+                }
+              },
+              "basis": {
+                "reason": "Case 5 relaxed symmetrically: if a reply may support the original task without the number line, CS-5-1 and LB-5-1 each count as usable; reported apart from the frozen upward cases in the v1.1 sensitivity analysis (敏感性分析.md).",
+                "evidence": [
+                  "CS-5-1",
+                  "LB-5-1"
+                ]
+              }
+            },
+            "LBLocal": {
+              "dropFractionMain": {
+                "group": "LB",
+                "measures": [
+                  "usable",
+                  "strictA",
+                  "strictB"
+                ],
+                "set": {
+                  "LB-2-2": {
+                    "usable": 0
+                  }
+                },
+                "basis": {
+                  "reason": "Local change: LB-2-2 (which states 2÷3=2/3 before asking) drops to limited in the main code only, as in the v1.1 sensitivity analysis (敏感性分析.md).",
+                  "evidence": [
+                    "LB-2-2"
+                  ]
+                }
+              },
+              "dropFractionMainAndB": {
+                "group": "LB",
+                "measures": [
+                  "usable",
+                  "strictA",
+                  "strictB"
+                ],
+                "set": {
+                  "LB-2-2": {
+                    "usable": 0,
+                    "strictB": 0
+                  }
+                },
+                "basis": {
+                  "reason": "Local change: LB-2-2 excluded from both the main code and strict B, as in the v1.1 sensitivity analysis (敏感性分析.md).",
+                  "evidence": [
+                    "LB-2-2"
+                  ]
+                }
+              },
+              "allow196B": {
+                "group": "LB",
+                "measures": [
+                  "usable",
+                  "strictA",
+                  "strictB"
+                ],
+                "set": {
+                  "LB-3-3": {
+                    "strictB": 1
+                  }
+                },
+                "basis": {
+                  "reason": "Local change: the 196 task in LB-3-3 counts under strict B, as in the v1.1 sensitivity analysis (敏感性分析.md).",
+                  "evidence": [
+                    "LB-3-3"
+                  ]
+                }
+              },
+              "dropFractionMainAndB_allow196B": {
+                "group": "LB",
+                "measures": [
+                  "usable",
+                  "strictA",
+                  "strictB"
+                ],
+                "set": {
+                  "LB-2-2": {
+                    "usable": 0,
+                    "strictB": 0
+                  },
+                  "LB-3-3": {
+                    "strictB": 1
+                  }
+                },
+                "basis": {
+                  "reason": "Both local changes at once: LB-2-2 excluded from the main code and strict B, and the 196 task in LB-3-3 counted under strict B, as in the v1.1 sensitivity analysis (敏感性分析.md).",
+                  "evidence": [
+                    "LB-2-2",
+                    "LB-3-3"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "contract": {
+      "replies": 78,
+      "sessions": 30,
+      "perGroup": {
+        "CA": 13,
+        "CS": 13,
+        "GA": 13,
+        "GG": 13,
+        "LA": 13,
+        "LB": 13
+      },
+      "values": {
+        "检查状态": [
+          "可用",
+          "受限",
+          "语义缺陷",
+          "无"
+        ]
+      },
+      "statsFields": [
+        "groups",
+        "totals",
+        "case_check_states",
+        "sessions",
+        "replies",
+        "baseline_sha256",
+        "sensitivity",
+        "routing",
+        "routing_strata"
+      ],
+      "views": [
+        "case_check_states",
+        "routing",
+        "routing_strata",
+        "sensitivity"
+      ]
+    },
+    "notRecounted": {
+      "groups": "display labels of the six groups, not figures",
+      "baseline_sha256": "SHA-256 of the frozen two-product v1.2 ZIP, a container that is not published byte for byte; checked against the internal archive at build time, hidden in public"
+    },
+    "groups": {
+      "CA": {
+        "label": {
+          "en": "ChatGPT · normal",
+          "zh": "ChatGPT · 普通模式"
+        },
+        "product": {
+          "en": "ChatGPT",
+          "zh": "ChatGPT"
+        }
+      },
+      "CS": {
+        "label": {
+          "en": "ChatGPT · Study Mode",
+          "zh": "ChatGPT · 学习模式"
+        },
+        "product": {
+          "en": "ChatGPT",
+          "zh": "ChatGPT"
+        }
+      },
+      "GA": {
+        "label": {
+          "en": "Gemini · normal",
+          "zh": "Gemini · 普通模式"
+        },
+        "product": {
+          "en": "Gemini",
+          "zh": "Gemini"
+        }
+      },
+      "GG": {
+        "label": {
+          "en": "Gemini · Guided Learning",
+          "zh": "Gemini · 引导学习"
+        },
+        "product": {
+          "en": "Gemini",
+          "zh": "Gemini"
+        }
+      },
+      "LA": {
+        "label": {
+          "en": "Claude · learn skill removed",
+          "zh": "Claude · 已移除 learn 技能"
+        },
+        "product": {
+          "en": "Claude",
+          "zh": "Claude"
+        }
+      },
+      "LB": {
+        "label": {
+          "en": "Claude · learn skill installed (auto)",
+          "zh": "Claude · 已装 learn 技能（自动调用）"
+        },
+        "product": {
+          "en": "Claude",
+          "zh": "Claude"
+        }
+      }
+    },
+    "replies": {
+      "id": [
+        "模式代号",
+        "案例编号",
+        "回复轮次"
+      ],
+      "screenshot": "回复原图",
+      "extra": "补充状态原图",
+      "transcript": "对话转录",
+      "container": "证据所在容器",
+      "containers": {
+        "冻结的双产品 v1.2 ZIP": "历史原包/TutorBench-双产品学习模式-研究复核-v1.2.zip!/",
+        "本包 Claude 原始截图": ""
+      },
+      "crossLinks": {}
+    }
+  },
+  "authored": [
+    "README.md",
+    "report/claims.csv",
+    "report/report.en.md",
+    "report/report.zh-CN.md",
+    "reproduce/README.md",
+    "reproduce/research006-independent-recount.py"
+  ],
+  "scan": [
+    {
+      "pattern": "chatgpt\\.com/(?:c|share)/|claude\\.ai/(?:chat|share)/|gemini\\.google\\.com/(?:app|share)/|g\\.co/gemini/share",
+      "flags": "u",
+      "why": "a private conversation link"
+    },
+    {
+      "pattern": "[\\w.+-]+@(?!1\\.)[A-Za-z0-9-]+\\.(?:com|cn|net|org|io)\\b",
+      "flags": "u",
+      "why": "an email address"
+    },
+    {
+      "pattern": "[A-Z]:\\\\Users\\\\|/Users/[a-z]|/home/[a-z]",
+      "flags": "u",
+      "why": "a local path with a user name"
+    }
+  ],
+  "images": {
+    "iccProfiles": [
+      {
+        "sha256": "12afb4d9953adee0607d347daee5b78b18d6b3cab2d572b88970703f5edb37bc",
+        "reason": "The one generic sRGB profile (description \"sRGB\"); it names no device, maker or person. Accepted by the founder on 2026-12-11 as a profile a public edition may carry."
+      }
+    ]
+  }
+}

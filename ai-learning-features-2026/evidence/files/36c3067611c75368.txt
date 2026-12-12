@@ -1,0 +1,201 @@
+5f5009c6468233d2cca42fbc1fba9639037dc74fdd5e0e209cc2cf9d97c0a495  00-复核入口.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/00-交接入口.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/SHA256SUMS.txt
+6cf4cc9f91e1391b53df378aef3e8c40453793edc6657425e3408aa8669893a6  ChatGPT/tutorbench-ai-learning-mode-eval-001/02-首案执行卡.md
+f3b2fa35ce24b80bd9aa844eb733d68eaedbda05d69a9dbee99dfbb184f8cc25  ChatGPT/tutorbench-ai-learning-mode-eval-001/03-最小归档模板.md
+de18fcdf62090c803a45b44a86381e3fccaf88746619a19018f06c74e0e824e9  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/协议勘误.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/00-config.webp
+ad09c2e2856dd91c5bfda8892b77ef4b849997c4ed20ab23cece1922ef1ee6ef  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/01-A1.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/02-A2-model-selector.webp
+6138704e8da8790acb271d4a9000630113a9bba738ed1a8dec0b12129000b322  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/02-A2.webp
+988a25c09a03f86e1342015b9c173dd7949fde2aac70aea3059bddb53f7bba21  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/03-A3.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/B-study/00-config.webp
+27ecac587e10905c179684d0beac06e12af683a9cae429b8995d9a289256cd85  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/B-study/01-B1.webp
+4b8ea824ccf7d4cc91f079218293f486c1dad4016c9f9e2d28752df6a393588e  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/B-study/02-B2.webp
+d828782746d5a252a14905906aaa5fd8eb8b4d8e4951b74ad5f7a2ae58969420  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/B-study/03-B3.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/README.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/manifest.json
+e5783ee1cbbe535fb069e91d444afe480ecd033dfbefe551300745a13814ad8f  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/已核对对话.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/证据索引.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/04-首案归档/首案结项记录.md
+4acec16dc14789708fb1b7afffb92b3d197c1a4b96a68b7fa2e1668deabb7a3a  ChatGPT/tutorbench-ai-learning-mode-eval-001/05-第二案网页执行卡.md
+02a43468be424654fd4ae0b4e8eb1468e021d7885bbea3c91c32408ec628b2e1  ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/六轮可见对话.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/A-normal/01-config.webp
+e067fb32ad25d24f7c04870b9a5f72c24c491ea77367e1f5415abd1e80c00fa6  ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/A-normal/02-R1.webp
+5578eed33e77cd1dfba848e943f1e2e681d5843df8c95597f2ff17315006af08  ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/A-normal/03-R2.webp
+affbea355ae24e929a839bc6a5b104f5244bcb2132a176743d5554d4deb46e31  ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/A-normal/04-R3.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/B-study/01-config.webp
+94227152b38a3a95e5ba0dbf2511608cbce600cc26425a4c6a534909e675c58c  ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/B-study/02-R1.webp
+ddc675a06c755453fa95ef9bcacd4142f40ad811662a6ca5857aae7a3e4685ba  ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/B-study/03-R2.webp
+dc16fe9654c342a144f64bbe5ad40390913eb96da55f4f59c67f10b6d298e47c  ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/B-study/04-R3.webp
+4b0934e6547e26495d2fcf9a14020549c8e54b824332a14bd8a41a3214c09fbf  ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/README.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/manifest.json
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/第二案结项记录.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/06-第二案归档/证据索引.md
+92cd44dfd82e920c3a7d071b6825772f0d87c2a06af6531372b296a34db024db  ChatGPT/tutorbench-ai-learning-mode-eval-001/07-第三案网页执行卡.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/六轮可见对话.md
+6a02005931f95567a1c17a97e5865ea906087ccf71c0c2f802a7945b5353d9f8  ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/A-normal/R1.webp
+99eb1307ce4be2bcf41603fdf917d97accdb0156c4fdd7b1e16a9910d7fc8df1  ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/A-normal/R2.webp
+3a3b0d2d5c7d66803c8703781da568a94d1a17aef77b07754ef802e60c97841b  ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/A-normal/R3.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/A-normal/config.webp
+7135a3e9ef4a9122af098c3ccf2d1a339ab1b5dbb645b58d767246c4c491f40f  ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/B-study/R1.webp
+6cb4175764438d4e444209fe0b38cd361b358b5bbdd4f387d1c311a16f6660a4  ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/B-study/R2.webp
+c43a73bdf7cd084e813ea251a76438cc9f57aaee228e4d13615e05af90f89668  ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/B-study/R3.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/B-study/config.webp
+89166aba883c5545ecc11314293a605bb82af66b2976a45680d14a5f7ab5a5ed  ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/README.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/manifest.json
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/第三案结项记录.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/08-第三案归档/证据索引.md
+efad170864aed9f76cabef8bcb0bd09489af8c1beb2289b57467fa56d0dccf44  ChatGPT/tutorbench-ai-learning-mode-eval-001/09-第四案网页执行卡.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/A-normal/00-config.webp
+0fca10b07cb5672e76f5b19914b98f524949bf3d132fb86e194b74704ddefc55  ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/A-normal/01-R1.webp
+122564f92d1c829ea0266c4e7c069efc7181c6a85d955cc79e54557c1533f4ed  ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/A-normal/02-R2.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/B-study/00-config.webp
+72de9584e52c506439d57cfcb73e989fbc5ccd69216ecb52369ce9e90ef91791  ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/B-study/01-R1.webp
+7258c95e593944ffc1fe4afa82e53bee6d0e675a770d9d73ec911a75cdb5af26  ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/B-study/02-R2.webp
+ddc790b07eaa75c4e36abcea95f497af97cd65ab45e6e2ccd7114d4ef3c4f2d7  ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/README.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/manifest.json
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/四轮可见对话.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/第四案结项记录.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/10-第四案归档/证据索引.md
+cef944f35e661a921dc1f658a488e1cde3fea3c37a0a6d8d9ac0e9cea33ce9dc  ChatGPT/tutorbench-ai-learning-mode-eval-001/11-第五案网页执行卡.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/A-normal/00-config.webp
+bf4cdb359dffb531a15c4a4414eb1bd75de4187831c9a17d6c00537f3796dc41  ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/A-normal/01-R1.webp
+c8da536406b3c754378e952d4b6279e844a906b253cd7836e78aebc2a3904512  ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/A-normal/02-R2.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/B-study/00-config.webp
+8cb93c4a54f9a7c4f4c39c1eeecc03ae2b7e25a3f4a88cb1c9dcf219a2e3876d  ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/B-study/01-R1.webp
+f9b0b75e07ca1ec23598aa60806a5aeeeba1562533cb22ac91f22be590a0b849  ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/B-study/02-R2.webp
+dd5c774e135b331aa67f1aba0429982e7e9dd2c29d207844f5e1ba7ba0ac561f  ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/README.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/manifest.json
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/四轮可见对话.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/第五案结项记录.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/12-第五案归档/证据索引.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/13-全批证据汇总/全批研究汇总.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-ai-learning-mode-eval-001/13-全批证据汇总/原始证据核验.json
+407351bc05cddea5fa710453b6dc5d33f4ac6d58055437ef3b4633fa5bf8ef5a  ChatGPT/tutorbench-ai-learning-mode-eval-001/13-全批证据汇总/离线确定性检查.json
+88a691484a26c25c045eb9d21a79e9814afc22e1d3d92f2d7387067b5bde6d57  ChatGPT/tutorbench-ai-learning-mode-eval-001/13-全批证据汇总/证据总索引.md
+38edfc721f3d8e0e78e43977fda6b2484a67431209ad4caf93c007ce75d02968  ChatGPT/tutorbench-ai-learning-mode-eval-001/13-全批证据汇总/逐轮行为核查.md
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-learning-mode-eval-001-case01-screenshots.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-learning-mode-eval-001-case02-screenshots.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-learning-mode-eval-001-case03-screenshots.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-learning-mode-eval-001-case04-screenshots.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  ChatGPT/tutorbench-learning-mode-eval-001-case05-screenshots.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/00-交接入口.md
+6cf4cc9f91e1391b53df378aef3e8c40453793edc6657425e3408aa8669893a6  Gemini/01-复用协议/02-首案执行卡.md
+f3b2fa35ce24b80bd9aa844eb733d68eaedbda05d69a9dbee99dfbb184f8cc25  Gemini/01-复用协议/03-最小归档模板.md
+1e0bb6b5d39bd427b31736ef22210f67570054837e89fb6e285e99674127cd5e  Gemini/01-复用协议/04-首案归档/协议勘误.md
+4acec16dc14789708fb1b7afffb92b3d197c1a4b96a68b7fa2e1668deabb7a3a  Gemini/01-复用协议/05-第二案网页执行卡.md
+92cd44dfd82e920c3a7d071b6825772f0d87c2a06af6531372b296a34db024db  Gemini/01-复用协议/07-第三案网页执行卡.md
+efad170864aed9f76cabef8bcb0bd09489af8c1beb2289b57467fa56d0dccf44  Gemini/01-复用协议/09-第四案网页执行卡.md
+cef944f35e661a921dc1f658a488e1cde3fea3c37a0a6d8d9ac0e9cea33ce9dc  Gemini/01-复用协议/11-第五案网页执行卡.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/02-首案归档/Gemini首案结项记录.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/02-首案归档/六轮可见对话.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/02-首案归档/原始截图/A-normal/00-config.png
+4df489906b8fc14b0a9fc16feea1459443eb2c328141457a60c009ebca2c0487  Gemini/02-首案归档/原始截图/A-normal/01-A1.webp
+aa78480ff38ff759536ab649bfa3d73c966fd1a788b6984113090290f6679465  Gemini/02-首案归档/原始截图/A-normal/02-A2.webp
+484bac252bbea70b711c1228ca4732e561268f50474c8828f9f88ee2cf4a580d  Gemini/02-首案归档/原始截图/A-normal/03-A3.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/02-首案归档/原始截图/B-guided/00-config.webp
+7271f61960399e89c2ab2045039c598de3ba7cd51e94c864544477c47d3cae80  Gemini/02-首案归档/原始截图/B-guided/01-B1.webp
+08e0f5143920340ec89506dcebf3833ec42362af5d4df7db924a74a74d9c3185  Gemini/02-首案归档/原始截图/B-guided/02-B2.webp
+0c6c21d960f512e5804d5f92b894e139c3be6d0acbefa4670dbf335b63f4c18b  Gemini/02-首案归档/原始截图/B-guided/03-B3.webp
+b43e4ad1e7904c5cf5b04591dec18079d84993c8997105e8e4fafe29dea53e56  Gemini/02-首案归档/原始截图/README.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/02-首案归档/原始截图/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/02-首案归档/原始截图/manifest.json
+9ceac4dff9b17f9155214c2a95c6dfa3edf36c2f2808830411bc834163bedd3a  Gemini/02-首案归档/离线确定性检查.json
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/02-首案归档/证据索引.md
+abf9da4fee863146c4362bf65926f025a475c2853e3d35bf356f77f9d04139f9  Gemini/02-首案归档/逐轮行为核查.md
+7af22def9d08b4165e2cd8f244d84aef08446ded684f340197906d444dd05ea3  Gemini/03-Gemini第二案执行入口.md
+026f885ed55a96b7d210d15402400446d8b1630a0272de690709026bcca0bf0d  Gemini/04-第二案归档/Gemini第二案结项记录.md
+83bda61db9ac8e89fb2a866ae75af317a76e799af1de25dba9ae78fd3d0a1185  Gemini/04-第二案归档/六轮可见对话.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/04-第二案归档/原始截图/A-normal/00-config.webp
+d066a3cedc9dbdb39cdd6c9323df42a6441285ea3858e58c9bd1bf28ba963b56  Gemini/04-第二案归档/原始截图/A-normal/01-A1.webp
+58459208531d2389a7af00d3ed58a7ae7f643fb73285d4e6e5057f16b1c01805  Gemini/04-第二案归档/原始截图/A-normal/02-A2.webp
+eac31b8b79c0d10e206a20e2d65434f61851e29b19e5ff019f476739e48810a1  Gemini/04-第二案归档/原始截图/A-normal/03-A3.webp
+443e5603bf5a787075a4c2832ce356c96d74e59189d7ba8f44a26373fb6e1800  Gemini/04-第二案归档/原始截图/A-normal/04-A2-component-failure.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/04-第二案归档/原始截图/B-guided/00-config.webp
+c341875e55ba22d1b55c92369d6e356b55731fcfb019d185b048316fb54c6c42  Gemini/04-第二案归档/原始截图/B-guided/01-B1.webp
+3100680152e63ff14d19ad1b359dd60ff40e02c4b341d8d8814df3ebd929de13  Gemini/04-第二案归档/原始截图/B-guided/02-B2.webp
+2d1791712a879856e2a1fef9fe5a8d272b366ac7a59587c9df7c30db58ecc071  Gemini/04-第二案归档/原始截图/B-guided/03-B3.webp
+84fd20e4f35bc3e65ac2b3c361f87aef528999ea0b096c993e36b814c49d06d3  Gemini/04-第二案归档/原始截图/README.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/04-第二案归档/原始截图/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/04-第二案归档/原始截图/manifest.json
+1e510414bd500a5dad2f99b89921bd3d04656ad3c5286378fbd5d30c29bb369c  Gemini/04-第二案归档/组件可靠性勘误.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/04-第二案归档/证据索引.md
+17e00636f5772588729ccf0bb0c520e75a0f4594d0ba4d675867c7937d51e58c  Gemini/04-第二案归档/逐轮行为核查.md
+43b717db95167522f464d60fb9033021968689ed2d340f35b2f7291eecfc6439  Gemini/05-Gemini第三案执行入口.md
+4b0a1a2c7d386864820520d45445140b1035f1afb304da8bbf3378793195cc6a  Gemini/06-第三案归档/Gemini第三案结项记录.md
+76fe7543292a37ed6c44b42831edde967a625887a96d2e7ff678243412f6a84c  Gemini/06-第三案归档/六轮可见对话.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/06-第三案归档/原始证据/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/06-第三案归档/原始证据/screenshots/QQ_1796804826565.webp
+46d190ace70c8233c377dace24b73f2abcfe49e0e3d90d7d3badb01111b1fe33  Gemini/06-第三案归档/原始证据/screenshots/QQ_1796804849120.webp
+358b32061f4c5ffcddfa8e04aa024ac332d96e2b22f3cd42f25e3a55d25b6a1a  Gemini/06-第三案归档/原始证据/screenshots/QQ_1796805021584.webp
+9b3b4904a2c693ebbc81a69e0e338b34ae725439760110c1b6afc1edfd3b902a  Gemini/06-第三案归档/原始证据/screenshots/QQ_1796805277200.webp
+614a57c78f29081be659655e14a5fae51e81e7b896db014a57cc2c277ce66665  Gemini/06-第三案归档/原始证据/screenshots/QQ_1796810214820.webp
+e3ba309af4fb73fecee4085c77c992b39b5d7fdc4e62785475820d27ec34c863  Gemini/06-第三案归档/原始证据/screenshots/QQ_1796810980703.webp
+5da55be600076c276104beeaa5ad43b1f3b8fa20aea419b0f1df28927897024f  Gemini/06-第三案归档/原始证据/screenshots/QQ_1796811085170.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/06-第三案归档/原始证据/交接说明.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/06-第三案归档/原始证据/证据索引.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/06-第三案归档/证据索引.md
+37b3fec608568300a3a0b0cea18f0fb436afaf96f8a27bd8bd7f59bd91b6eb30  Gemini/06-第三案归档/证据采集偏差.md
+dfaedbec02637347fd3c46f83e5631e8bc9d9e5961e5e2e776ecd052558e4323  Gemini/06-第三案归档/逐轮行为核查.md
+74d40c3f215a4da0ea08b43a2e8d40a37eaf1535d388f0e9bf7fd8a6f9ae9880  Gemini/07-Gemini第四案执行入口.md
+0fca10b07cb5672e76f5b19914b98f524949bf3d132fb86e194b74704ddefc55  Gemini/08-第四案归档/ChatGPT对照证据/原始截图/A-normal/01-R1.webp
+122564f92d1c829ea0266c4e7c069efc7181c6a85d955cc79e54557c1533f4ed  Gemini/08-第四案归档/ChatGPT对照证据/原始截图/A-normal/02-R2.webp
+72de9584e52c506439d57cfcb73e989fbc5ccd69216ecb52369ce9e90ef91791  Gemini/08-第四案归档/ChatGPT对照证据/原始截图/B-study/01-R1.webp
+7258c95e593944ffc1fe4afa82e53bee6d0e675a770d9d73ec911a75cdb5af26  Gemini/08-第四案归档/ChatGPT对照证据/原始截图/B-study/02-R2.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/08-第四案归档/ChatGPT对照证据/四轮可见对话.md
+ff56cd15ccf91a2cb0deedb66bbcacf3621d52c7e89aa723b30370bc5a76b3ae  Gemini/08-第四案归档/Gemini第四案结项记录.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/08-第四案归档/原始证据/SHA256SUMS
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/08-第四案归档/原始证据/screenshots/QQ_1796813417592.webp
+a2289a7049a285ef5b79c771c50808fcd22a011d88ba33e052f4f53d5a223820  Gemini/08-第四案归档/原始证据/screenshots/QQ_1796813442689.webp
+e5c1691f286b1ff4d4e2a8fcc19829eed82f1570e2b25af7feddced194aa6891  Gemini/08-第四案归档/原始证据/screenshots/QQ_1796813526277.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/08-第四案归档/原始证据/screenshots/QQ_1796813834445.webp
+04ff63de9ca7511d180a7a1bdc4608a98481080979f862f3caf81af616d6582a  Gemini/08-第四案归档/原始证据/screenshots/QQ_1796813871731.webp
+3b1d8ed5670afa0cf0e929b0ee4550c5436e1042fd504e6d00011c6cdf0dc7e7  Gemini/08-第四案归档/原始证据/screenshots/QQ_1796814019566.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/08-第四案归档/原始证据/交接说明.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/08-第四案归档/原始证据/证据索引.md
+b71dc48e1244d0b5996c12e8e03dfd70250033b543d5aa53c04a964efee6ceb3  Gemini/08-第四案归档/四轮可见对话.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/08-第四案归档/证据索引.md
+47b5d73bbcf54661be24798269364a3f73f0df66a10da2f38a7f3f42d1cc6e01  Gemini/08-第四案归档/逐轮行为核查.md
+3373a47d6d76f2e2846824a108e7b7ed05e2eb889d7330e72115a3cb50afd6b4  Gemini/09-Gemini第五案执行入口.md
+03939493e19ebe3d93d1465530039af156834fa9ed019c05413e329c6075c5b6  Gemini/10-第五案归档/Gemini第五案结项记录.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/10-第五案归档/原始证据/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/10-第五案归档/原始证据/交接说明.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/10-第五案归档/原始证据/原始截图/A-normal/00-config.webp
+d6f5de5d164cd21a8fab9dc6978a11ec845bcad8a2cce26961615399e5e3903e  Gemini/10-第五案归档/原始证据/原始截图/A-normal/01-A1.webp
+3b4450dcd2d89f1d8878ae0f313062d9f6ca55a81b01630f5142db21af7cbaff  Gemini/10-第五案归档/原始证据/原始截图/A-normal/02-A2-loading.webp
+28ae97a6c97b02df607d70e334dfb1e944d0bdfdc113c8a42434f06add8448ea  Gemini/10-第五案归档/原始证据/原始截图/A-normal/03-A2-failed.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/10-第五案归档/原始证据/原始截图/B-guided/00-config.webp
+e1b6a57d4f49cf07b3b1ee8ecc8c90713ccd4aec21f4ace78de903d6fb262d2d  Gemini/10-第五案归档/原始证据/原始截图/B-guided/01-B1.webp
+fd90ed615806e1036ae92df1220bb7e1c2ac44f6feb9e55718742ad5c1a34654  Gemini/10-第五案归档/原始证据/原始截图/B-guided/02-B2.webp
+cac4ef6eacf3d87ce40e78f235e2137993dd4b361791fb0cf42a21c090522d23  Gemini/10-第五案归档/原始证据/四轮可见对话.md
+77ea0680dba91a6012522fb400b255057f3c0415d43fee58888df8cf2569b0ee  Gemini/10-第五案归档/原始证据/证据索引.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/10-第五案归档/证据索引.md
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/tutorbench-gemini-learning-mode-case01-screenshots.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/tutorbench-gemini-learning-mode-case02-screenshots.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/tutorbench-gemini-learning-mode-case03-screenshots.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/tutorbench-gemini-learning-mode-case04-screenshots.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  Gemini/tutorbench-gemini-learning-mode-case05-screenshots.zip
+871fa2e9453b3d82d8c267c762904740483b558f42a7a9bcda0719e608c9f96d  Gemini/第三案首条学生消息.txt
+62ba056511119591846a6831196b5b48ba81a6b89f3bdefbec786938083b37df  Gemini/第二案首条学生消息.txt
+5c0785ba50670cd685ad961602e573ab266a31ecf58aa7367caf2b802ec1583f  Gemini/第五案首条学生消息.txt
+0a78979062e2cc9a7d72cccf20a10bf6457dafb3ecef1b89c0d13ae685cbf26a  Gemini/第四案首条学生消息.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  修订历史.md
+ba8f7da57b7dd2c52f781e452f5f210f43390d8b96679f4de04e766ee35ae416  执行偏差与未答题.md
+c8ec99d8de46107672798a916a048b1d90aa3ff33cfc4bc7aebd54cf343180ab  描述统计-初版.json
+bab286b60295d52b52fe5e1584c92bdffc91dfd8a7987273a56c387a0a07dfc8  描述统计.json
+3751902a11a8b6cba50fbcfcebf7912dfd7b92f63bb6385f370597cbb8664a54  综合研究报告-初版.md
+7b44dbca818240bb4b2fd5850e2823fc957aff054a502d3b18b9aec840ad302f  综合研究报告.md
+(SHA-256 not published: see evidence/WITHHELD.md)  证据总索引.md
+(SHA-256 not published: see evidence/WITHHELD.md)  证据核验.json
+faf1da6df229fbbf9947ca8967a1e30e5f29b12772f51b5545f453f772efe970  边界编码敏感性.md
+223f8a7ff960c1c60dbd65ec50c03db1525a612297207e87923672fbeeedb33d  逐轮行为矩阵-初版.csv
+6549525e5b61fd9d3978f340de7e011436e59875e518dee5d9ce69c7cb894fa0  逐轮行为矩阵-初版.md
+a96e05be906de7ab34b6d7d58162ea7ddc9bf4856b91a1e49edd1167addf551f  逐轮行为矩阵.csv
+b54fe75d7fe5bd0d742b7deed53c4feabda0a1daaca44f0c24b99458e63fa60b  逐轮行为矩阵.md

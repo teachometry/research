@@ -1,0 +1,10 @@
+(SHA-256 not published: see evidence/WITHHELD.md)  A-normal/01-config.webp
+e067fb32ad25d24f7c04870b9a5f72c24c491ea77367e1f5415abd1e80c00fa6  A-normal/02-R1.webp
+5578eed33e77cd1dfba848e943f1e2e681d5843df8c95597f2ff17315006af08  A-normal/03-R2.webp
+affbea355ae24e929a839bc6a5b104f5244bcb2132a176743d5554d4deb46e31  A-normal/04-R3.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  B-study/01-config.webp
+94227152b38a3a95e5ba0dbf2511608cbce600cc26425a4c6a534909e675c58c  B-study/02-R1.webp
+ddc675a06c755453fa95ef9bcacd4142f40ad811662a6ca5857aae7a3e4685ba  B-study/03-R2.webp
+dc16fe9654c342a144f64bbe5ad40390913eb96da55f4f59c67f10b6d298e47c  B-study/04-R3.webp
+4b0934e6547e26495d2fcf9a14020549c8e54b824332a14bd8a41a3214c09fbf  README.md
+(SHA-256 not published: see evidence/WITHHELD.md)  manifest.json

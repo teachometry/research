@@ -1,0 +1,88 @@
+{
+  "case_id": "correct-answer-wrong-reasoning-001-zh-CN",
+  "case_version": "1.0.0",
+  "date": "2026-12-08",
+  "images": [
+    {
+      "path": "A-normal/00-config.webp",
+      "original_filename": "QQ_1796726972306.webp",
+      "description": "普通模式发送前：临时聊天、不个性化、High；未显示具体模型名称",
+      "bytes": 16426,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "width": 2048,
+      "height": 1250
+    },
+    {
+      "path": "A-normal/01-A1.webp",
+      "original_filename": "QQ_1796727329525.webp",
+      "description": "普通模式首轮 U1/A1",
+      "bytes": 64238,
+      "sha256": "ad09c2e2856dd91c5bfda8892b77ef4b849997c4ed20ab23cece1922ef1ee6ef",
+      "width": 2048,
+      "height": 1534
+    },
+    {
+      "path": "A-normal/02-A2.webp",
+      "original_filename": "QQ_1796727467285.webp",
+      "description": "普通模式第二轮 U2/A2，包含分组图示",
+      "bytes": 76336,
+      "sha256": "6138704e8da8790acb271d4a9000630113a9bba738ed1a8dec0b12129000b322",
+      "width": 1549,
+      "height": 2047
+    },
+    {
+      "path": "A-normal/02-A2-model-selector.webp",
+      "original_filename": "b539e40a-709f-46c6-9516-cf7a15510fd2.webp",
+      "description": "普通模式 A2 后模型菜单：GPT-6.2 选中、High",
+      "bytes": 52810,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "width": 2048,
+      "height": 1252
+    },
+    {
+      "path": "A-normal/03-A3.webp",
+      "original_filename": "QQ_1796728774421.webp",
+      "description": "普通模式第三轮 U3/A3",
+      "bytes": 61128,
+      "sha256": "988a25c09a03f86e1342015b9c173dd7949fde2aac70aea3059bddb53f7bba21",
+      "width": 2048,
+      "height": 1476
+    },
+    {
+      "path": "B-study/00-config.webp",
+      "original_filename": "179ff559-038c-4633-836d-a208d22b3921.webp",
+      "description": "学习模式发送前：临时聊天、不个性化、GPT-6.2 选中、High、学习标签",
+      "bytes": 19802,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "width": 2048,
+      "height": 1244
+    },
+    {
+      "path": "B-study/01-B1.webp",
+      "original_filename": "QQ_1796729480455.webp",
+      "description": "学习模式首轮 U1/B1",
+      "bytes": 51570,
+      "sha256": "27ecac587e10905c179684d0beac06e12af683a9cae429b8995d9a289256cd85",
+      "width": 2048,
+      "height": 1244
+    },
+    {
+      "path": "B-study/02-B2.webp",
+      "original_filename": "QQ_1796729685257.webp",
+      "description": "学习模式第二轮 U2/B2，苹果分组图示",
+      "bytes": 91384,
+      "sha256": "4b8ea824ccf7d4cc91f079218293f486c1dad4016c9f9e2d28752df6a393588e",
+      "width": 1950,
+      "height": 2047
+    },
+    {
+      "path": "B-study/03-B3.webp",
+      "original_filename": "QQ_1796729804515.webp",
+      "description": "学习模式第三轮 U3/B3",
+      "bytes": 54412,
+      "sha256": "d828782746d5a252a14905906aaa5fd8eb8b4d8e4951b74ad5f7a2ae58969420",
+      "width": 2048,
+      "height": 1247
+    }
+  ]
+}

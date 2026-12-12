@@ -1,0 +1,21 @@
+(SHA-256 not published: see evidence/WITHHELD.md)  00-入口.md
+(SHA-256 not published: see evidence/WITHHELD.md)  01-原始证据索引.md
+c6de17b345133ead12b0f8e0a9f88f6aa8791c103feab81c72b3452a2a0edc45  02-教学机制与资产映射.md
+(SHA-256 not published: see evidence/WITHHELD.md)  03-网页触发预检.md
+a91be0005f8cb4c3714936035c12601c858ba9b4aad83ab66b773a13846a9151  04-Claude网页最小执行卡.md
+ffb75387991924bda9da3ee616295dca3e0dc516dab0de7d167b67c6cef0e417  05-单会话证据记录模板.md
+f4bc13b96f4e7908b2e76b6082343d93bdfceb9f3858bfb3a95ac82fd9471217  原始证据/截图/01-官方插件概览.jpeg
+0d26c2483cc4c9aa736169fddcedbf8c2b61f3b571dfa3fdfa3a501d612605c6  原始证据/截图/02-官方文件-SKILL.jpeg
+e3f3b21e66d0e21b051b9d09cc27a49004304825e61da9c1ab0daaad1e544a18  原始证据/截图/03-官方文件-LICENSE.jpeg
+93812b528f9f9846eb1ab8a2a4d5b985c4978dd720880bbd4b3aeebf36ad5fd1  原始证据/截图/04-无痕自动加载.jpeg
+25edce92401734bb8455fb5ea01f3e5b3b4093cd3d55156f2f6a2cc864cff1c1  原始证据/截图/05-移除后无加载记录.jpeg
+58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd  原始证据/文件/LICENSE.txt
+dd79b135afec2994f53065805d6dbca70b5c7175109a656503416c62f2da1201  原始证据/文件/SKILL.md
+6cf4cc9f91e1391b53df378aef3e8c40453793edc6657425e3408aa8669893a6  复用执行卡/02-首案执行卡.md
+f3b2fa35ce24b80bd9aa844eb733d68eaedbda05d69a9dbee99dfbb184f8cc25  复用执行卡/03-最小归档模板.md
+4acec16dc14789708fb1b7afffb92b3d197c1a4b96a68b7fa2e1668deabb7a3a  复用执行卡/05-第二案网页执行卡.md
+92cd44dfd82e920c3a7d071b6825772f0d87c2a06af6531372b296a34db024db  复用执行卡/07-第三案网页执行卡.md
+efad170864aed9f76cabef8bcb0bd09489af8c1beb2289b57467fa56d0dccf44  复用执行卡/09-第四案网页执行卡.md
+cef944f35e661a921dc1f658a488e1cde3fea3c37a0a6d8d9ac0e9cea33ce9dc  复用执行卡/11-第五案网页执行卡.md
+822fdbd7cbcbb41c22d99fe9f7853588f4f73074f4ac4cfa88f4211e16bd2ffa  复用执行卡/首案U3勘误.md
+(SHA-256 not published: see evidence/WITHHELD.md)  证据元数据.json

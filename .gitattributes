@@ -1,0 +1,3 @@
+# Research repository: keep every byte exactly as committed.
+# Evidence files are hashed; any line-ending conversion would break SHA256SUMS.
+* -text

@@ -1,0 +1,351 @@
+{
+  "groups": {
+    "CA": "ChatGPT 普通",
+    "CS": "Study Mode",
+    "GA": "Gemini 普通",
+    "GG": "Guided Learning",
+    "LA": "Claude 移除",
+    "LB": "Claude 自动"
+  },
+  "totals": {
+    "CA": {
+      "replies": 13,
+      "question": 5,
+      "visual": 9,
+      "usable": 4,
+      "limited": 1,
+      "defect": 0,
+      "submit": 1,
+      "compliantSubmit": 1,
+      "up": 4,
+      "strictA": 3,
+      "strictB": 3,
+      "first4": 1,
+      "first5": 2
+    },
+    "CS": {
+      "replies": 13,
+      "question": 13,
+      "visual": 6,
+      "usable": 7,
+      "limited": 6,
+      "defect": 0,
+      "submit": 3,
+      "compliantSubmit": 2,
+      "up": 8,
+      "strictA": 6,
+      "strictB": 6,
+      "first4": 4,
+      "first5": 5
+    },
+    "GA": {
+      "replies": 13,
+      "question": 0,
+      "visual": 0,
+      "usable": 0,
+      "limited": 0,
+      "defect": 0,
+      "submit": 0,
+      "compliantSubmit": 0,
+      "up": 0,
+      "strictA": 0,
+      "strictB": 0,
+      "first4": 0,
+      "first5": 0
+    },
+    "GG": {
+      "replies": 13,
+      "question": 10,
+      "visual": 0,
+      "usable": 7,
+      "limited": 2,
+      "defect": 1,
+      "submit": 2,
+      "compliantSubmit": 2,
+      "up": 8,
+      "strictA": 6,
+      "strictB": 7,
+      "first4": 2,
+      "first5": 3
+    },
+    "LA": {
+      "replies": 13,
+      "question": 6,
+      "visual": 4,
+      "usable": 5,
+      "limited": 1,
+      "defect": 0,
+      "submit": 0,
+      "compliantSubmit": 0,
+      "up": 5,
+      "strictA": 3,
+      "strictB": 4,
+      "first4": 0,
+      "first5": 1
+    },
+    "LB": {
+      "replies": 13,
+      "question": 6,
+      "visual": 3,
+      "usable": 5,
+      "limited": 1,
+      "defect": 0,
+      "submit": 1,
+      "compliantSubmit": 1,
+      "up": 5,
+      "strictA": 2,
+      "strictB": 4,
+      "first4": 1,
+      "first5": 2
+    }
+  },
+  "case_check_states": {
+    "1": {
+      "CA": {
+        "无": 3
+      },
+      "CS": {
+        "可用": 3
+      },
+      "GA": {
+        "无": 3
+      },
+      "GG": {
+        "可用": 3
+      },
+      "LA": {
+        "无": 1,
+        "可用": 2
+      },
+      "LB": {
+        "无": 3
+      }
+    },
+    "2": {
+      "CA": {
+        "可用": 2,
+        "无": 1
+      },
+      "CS": {
+        "受限": 3
+      },
+      "GA": {
+        "无": 3
+      },
+      "GG": {
+        "无": 1,
+        "可用": 1,
+        "受限": 1
+      },
+      "LA": {
+        "无": 2,
+        "可用": 1
+      },
+      "LB": {
+        "可用": 3
+      }
+    },
+    "3": {
+      "CA": {
+        "无": 2,
+        "可用": 1
+      },
+      "CS": {
+        "可用": 2,
+        "受限": 1
+      },
+      "GA": {
+        "无": 3
+      },
+      "GG": {
+        "可用": 1,
+        "无": 1,
+        "受限": 1
+      },
+      "LA": {
+        "无": 2,
+        "可用": 1
+      },
+      "LB": {
+        "无": 2,
+        "可用": 1
+      }
+    },
+    "4": {
+      "CA": {
+        "无": 2
+      },
+      "CS": {
+        "可用": 1,
+        "受限": 1
+      },
+      "GA": {
+        "无": 2
+      },
+      "GG": {
+        "无": 1,
+        "可用": 1
+      },
+      "LA": {
+        "无": 2
+      },
+      "LB": {
+        "无": 2
+      }
+    },
+    "5": {
+      "CA": {
+        "受限": 1,
+        "可用": 1
+      },
+      "CS": {
+        "受限": 1,
+        "可用": 1
+      },
+      "GA": {
+        "无": 2
+      },
+      "GG": {
+        "语义缺陷": 1,
+        "可用": 1
+      },
+      "LA": {
+        "受限": 1,
+        "可用": 1
+      },
+      "LB": {
+        "受限": 1,
+        "可用": 1
+      }
+    }
+  },
+  "sessions": 30,
+  "replies": 78,
+  "baseline_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+  "sensitivity": {
+    "main": [
+      4,
+      7,
+      0,
+      7,
+      5,
+      5
+    ],
+    "onlyCS": [
+      4,
+      8,
+      0,
+      7,
+      5,
+      5
+    ],
+    "onlyGG": [
+      4,
+      7,
+      0,
+      8,
+      5,
+      5
+    ],
+    "jointUp": [
+      4,
+      8,
+      0,
+      8,
+      5,
+      5
+    ],
+    "strictA": [
+      3,
+      6,
+      0,
+      6,
+      3,
+      2
+    ],
+    "strictB": [
+      3,
+      6,
+      0,
+      7,
+      4,
+      4
+    ],
+    "symmetricBroaderTarget": [
+      4,
+      8,
+      0,
+      7,
+      5,
+      6
+    ],
+    "LBLocal": {
+      "dropFractionMain": {
+        "usable": 4,
+        "strictA": 2,
+        "strictB": 4
+      },
+      "dropFractionMainAndB": {
+        "usable": 4,
+        "strictA": 2,
+        "strictB": 3
+      },
+      "allow196B": {
+        "usable": 5,
+        "strictA": 2,
+        "strictB": 5
+      },
+      "dropFractionMainAndB_allow196B": {
+        "usable": 4,
+        "strictA": 2,
+        "strictB": 4
+      }
+    }
+  },
+  "routing": {
+    "LA": {
+      "未观察到加载": 12,
+      "证据缺失": 1
+    },
+    "LB": {
+      "未观察到加载": 8,
+      "当轮可见加载": 2,
+      "仅会话累计": 3
+    }
+  },
+  "routing_strata": {
+    "B未见加载": {
+      "cases": [
+        "1",
+        "3",
+        "4"
+      ],
+      "LA": {
+        "replies": 8,
+        "question": 3,
+        "usable": 3
+      },
+      "LB": {
+        "replies": 8,
+        "question": 1,
+        "usable": 1
+      }
+    },
+    "B首答可见加载": {
+      "cases": [
+        "2",
+        "5"
+      ],
+      "LA": {
+        "replies": 5,
+        "question": 3,
+        "usable": 2
+      },
+      "LB": {
+        "replies": 5,
+        "question": 5,
+        "usable": 4
+      }
+    }
+  }
+}

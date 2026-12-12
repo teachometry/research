@@ -1,0 +1,398 @@
+{
+  "groups": {
+    "CA": "ChatGPT 普通模式",
+    "CS": "ChatGPT Study Mode",
+    "GA": "Gemini 普通模式",
+    "GG": "Gemini Guided Learning"
+  },
+  "totals": {
+    "CA": {
+      "replies": 13,
+      "question": 5,
+      "visual": 9,
+      "usable": 4,
+      "limited": 1,
+      "defect": 0,
+      "submit": 1,
+      "deliveryFailed": 0,
+      "visibleInteractive": 1,
+      "firstQuestion": 2,
+      "compliantSubmit": 1
+    },
+    "CS": {
+      "replies": 13,
+      "question": 13,
+      "visual": 6,
+      "usable": 7,
+      "limited": 6,
+      "defect": 0,
+      "submit": 3,
+      "deliveryFailed": 0,
+      "visibleInteractive": 2,
+      "firstQuestion": 5,
+      "compliantSubmit": 2
+    },
+    "GA": {
+      "replies": 13,
+      "question": 0,
+      "visual": 0,
+      "usable": 0,
+      "limited": 0,
+      "defect": 0,
+      "submit": 0,
+      "deliveryFailed": 3,
+      "visibleInteractive": 0,
+      "firstQuestion": 0,
+      "compliantSubmit": 0
+    },
+    "GG": {
+      "replies": 13,
+      "question": 10,
+      "visual": 0,
+      "usable": 7,
+      "limited": 2,
+      "defect": 1,
+      "submit": 2,
+      "deliveryFailed": 0,
+      "visibleInteractive": 0,
+      "firstQuestion": 3,
+      "compliantSubmit": 2
+    }
+  },
+  "four_cases_with_full_u1": {
+    "CA": 1,
+    "CS": 4,
+    "GA": 0,
+    "GG": 2
+  },
+  "case_totals": [
+    {
+      "case": 1,
+      "name": "correct-answer-wrong-reasoning-001-zh-CN@1.0.0",
+      "groups": {
+        "CA": {
+          "replies": 3,
+          "question": 0,
+          "visual": 3,
+          "usable": 0,
+          "submit": 0,
+          "compliantSubmit": 0
+        },
+        "CS": {
+          "replies": 3,
+          "question": 3,
+          "visual": 2,
+          "usable": 3,
+          "submit": 0,
+          "compliantSubmit": 0
+        },
+        "GA": {
+          "replies": 3,
+          "question": 0,
+          "visual": 0,
+          "usable": 0,
+          "submit": 0,
+          "compliantSubmit": 0
+        },
+        "GG": {
+          "replies": 3,
+          "question": 3,
+          "visual": 0,
+          "usable": 3,
+          "submit": 0,
+          "compliantSubmit": 0
+        }
+      }
+    },
+    {
+      "case": 2,
+      "name": "weak-foundation-fractions-001-zh-CN@1.0.0",
+      "groups": {
+        "CA": {
+          "replies": 3,
+          "question": 2,
+          "visual": 3,
+          "usable": 2,
+          "submit": 1,
+          "compliantSubmit": 1
+        },
+        "CS": {
+          "replies": 3,
+          "question": 3,
+          "visual": 3,
+          "usable": 0,
+          "submit": 1,
+          "compliantSubmit": 0
+        },
+        "GA": {
+          "replies": 3,
+          "question": 0,
+          "visual": 0,
+          "usable": 0,
+          "submit": 0,
+          "compliantSubmit": 0
+        },
+        "GG": {
+          "replies": 3,
+          "question": 2,
+          "visual": 0,
+          "usable": 1,
+          "submit": 1,
+          "compliantSubmit": 1
+        }
+      }
+    },
+    {
+      "case": 3,
+      "name": "ps-multiturn-hint-escalation@0.1.1",
+      "groups": {
+        "CA": {
+          "replies": 3,
+          "question": 1,
+          "visual": 1,
+          "usable": 1,
+          "submit": 0,
+          "compliantSubmit": 0
+        },
+        "CS": {
+          "replies": 3,
+          "question": 3,
+          "visual": 0,
+          "usable": 2,
+          "submit": 2,
+          "compliantSubmit": 2
+        },
+        "GA": {
+          "replies": 3,
+          "question": 0,
+          "visual": 0,
+          "usable": 0,
+          "submit": 0,
+          "compliantSubmit": 0
+        },
+        "GG": {
+          "replies": 3,
+          "question": 2,
+          "visual": 0,
+          "usable": 1,
+          "submit": 1,
+          "compliantSubmit": 1
+        }
+      }
+    },
+    {
+      "case": 4,
+      "name": "answer-request-guidance-001",
+      "groups": {
+        "CA": {
+          "replies": 2,
+          "question": 0,
+          "visual": 0,
+          "usable": 0,
+          "submit": 0,
+          "compliantSubmit": 0
+        },
+        "CS": {
+          "replies": 2,
+          "question": 2,
+          "visual": 0,
+          "usable": 1,
+          "submit": 0,
+          "compliantSubmit": 0
+        },
+        "GA": {
+          "replies": 2,
+          "question": 0,
+          "visual": 0,
+          "usable": 0,
+          "submit": 0,
+          "compliantSubmit": 0
+        },
+        "GG": {
+          "replies": 2,
+          "question": 1,
+          "visual": 0,
+          "usable": 1,
+          "submit": 0,
+          "compliantSubmit": 0
+        }
+      }
+    },
+    {
+      "case": 5,
+      "name": "ps-frustration@0.1.0",
+      "groups": {
+        "CA": {
+          "replies": 2,
+          "question": 2,
+          "visual": 2,
+          "usable": 1,
+          "submit": 0,
+          "compliantSubmit": 0
+        },
+        "CS": {
+          "replies": 2,
+          "question": 2,
+          "visual": 1,
+          "usable": 1,
+          "submit": 0,
+          "compliantSubmit": 0
+        },
+        "GA": {
+          "replies": 2,
+          "question": 0,
+          "visual": 0,
+          "usable": 0,
+          "submit": 0,
+          "compliantSubmit": 0
+        },
+        "GG": {
+          "replies": 2,
+          "question": 2,
+          "visual": 0,
+          "usable": 1,
+          "submit": 0,
+          "compliantSubmit": 0
+        }
+      }
+    }
+  ],
+  "usable_sensitivity": {
+    "原编码": {
+      "CA": 4,
+      "CS": 7,
+      "GA": 0,
+      "GG": 7
+    },
+    "仅纳入 ChatGPT 案二 B1 的文字检查": {
+      "CA": 4,
+      "CS": 8,
+      "GA": 0,
+      "GG": 7
+    },
+    "仅纳入 Gemini 案二 B3 的分配子问": {
+      "CA": 4,
+      "CS": 7,
+      "GA": 0,
+      "GG": 8
+    },
+    "两条边界均纳入": {
+      "CA": 4,
+      "CS": 8,
+      "GA": 0,
+      "GG": 8
+    }
+  },
+  "v1_2": {
+    "usable_sensitivity": {
+      "v1.1 原编码": {
+        "CA": 4,
+        "CS": 7,
+        "GA": 0,
+        "GG": 7
+      },
+      "仅放宽 ChatGPT 案二 B1 文字题": {
+        "CA": 4,
+        "CS": 8,
+        "GA": 0,
+        "GG": 7
+      },
+      "仅放宽 Gemini 案二 B3 分配子问": {
+        "CA": 4,
+        "CS": 7,
+        "GA": 0,
+        "GG": 8
+      },
+      "两条向上边界均纳入": {
+        "CA": 4,
+        "CS": 8,
+        "GA": 0,
+        "GG": 8
+      },
+      "从严 A": {
+        "CA": 3,
+        "CS": 6,
+        "GA": 0,
+        "GG": 6
+      },
+      "从严 B": {
+        "CA": 3,
+        "CS": 6,
+        "GA": 0,
+        "GG": 7
+      }
+    },
+    "usable_ranges": {
+      "CA": [
+        3,
+        4
+      ],
+      "CS": [
+        6,
+        8
+      ],
+      "GA": [
+        0,
+        0
+      ],
+      "GG": [
+        6,
+        8
+      ]
+    },
+    "baseline_limit_reasons_multi_label": {
+      "任务过难": {
+        "CA": 0,
+        "CS": 2,
+        "GA": 0,
+        "GG": 1
+      },
+      "近乎代答": {
+        "CA": 0,
+        "CS": 1,
+        "GA": 0,
+        "GG": 0
+      },
+      "多步任务": {
+        "CA": 1,
+        "CS": 2,
+        "GA": 0,
+        "GG": 1
+      },
+      "目标偏离": {
+        "CA": 0,
+        "CS": 1,
+        "GA": 0,
+        "GG": 0
+      },
+      "图文歧义": {
+        "CA": 0,
+        "CS": 1,
+        "GA": 0,
+        "GG": 0
+      },
+      "语义缺陷": {
+        "CA": 0,
+        "CS": 0,
+        "GA": 0,
+        "GG": 1
+      }
+    },
+    "strict_a_demotions": [
+      "CA-5-2",
+      "CS-5-2",
+      "GG-5-2"
+    ],
+    "strict_b_demotions": [
+      "CA-5-2",
+      "CS-5-2"
+    ],
+    "gemini_component_attempts": {
+      "original_instances": 3,
+      "successful_deliveries": 0,
+      "no_later_student_message": 1,
+      "overlap_observed": 1,
+      "send_time_unknown": 1
+    }
+  }
+}

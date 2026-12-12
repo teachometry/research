@@ -1,0 +1,85 @@
+(SHA-256 not published: see evidence/WITHHELD.md)  00-交接入口.md
+6cf4cc9f91e1391b53df378aef3e8c40453793edc6657425e3408aa8669893a6  tutorbench-ai-learning-mode-eval-001/02-首案执行卡.md
+f3b2fa35ce24b80bd9aa844eb733d68eaedbda05d69a9dbee99dfbb184f8cc25  tutorbench-ai-learning-mode-eval-001/03-最小归档模板.md
+de18fcdf62090c803a45b44a86381e3fccaf88746619a19018f06c74e0e824e9  tutorbench-ai-learning-mode-eval-001/04-首案归档/协议勘误.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/00-config.webp
+ad09c2e2856dd91c5bfda8892b77ef4b849997c4ed20ab23cece1922ef1ee6ef  tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/01-A1.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/02-A2-model-selector.webp
+6138704e8da8790acb271d4a9000630113a9bba738ed1a8dec0b12129000b322  tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/02-A2.webp
+988a25c09a03f86e1342015b9c173dd7949fde2aac70aea3059bddb53f7bba21  tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/A-normal/03-A3.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/B-study/00-config.webp
+27ecac587e10905c179684d0beac06e12af683a9cae429b8995d9a289256cd85  tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/B-study/01-B1.webp
+4b8ea824ccf7d4cc91f079218293f486c1dad4016c9f9e2d28752df6a393588e  tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/B-study/02-B2.webp
+d828782746d5a252a14905906aaa5fd8eb8b4d8e4951b74ad5f7a2ae58969420  tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/B-study/03-B3.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/README.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/04-首案归档/原始截图/manifest.json
+e5783ee1cbbe535fb069e91d444afe480ecd033dfbefe551300745a13814ad8f  tutorbench-ai-learning-mode-eval-001/04-首案归档/已核对对话.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/04-首案归档/证据索引.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/04-首案归档/首案结项记录.md
+4acec16dc14789708fb1b7afffb92b3d197c1a4b96a68b7fa2e1668deabb7a3a  tutorbench-ai-learning-mode-eval-001/05-第二案网页执行卡.md
+02a43468be424654fd4ae0b4e8eb1468e021d7885bbea3c91c32408ec628b2e1  tutorbench-ai-learning-mode-eval-001/06-第二案归档/六轮可见对话.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/A-normal/01-config.webp
+e067fb32ad25d24f7c04870b9a5f72c24c491ea77367e1f5415abd1e80c00fa6  tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/A-normal/02-R1.webp
+5578eed33e77cd1dfba848e943f1e2e681d5843df8c95597f2ff17315006af08  tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/A-normal/03-R2.webp
+affbea355ae24e929a839bc6a5b104f5244bcb2132a176743d5554d4deb46e31  tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/A-normal/04-R3.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/B-study/01-config.webp
+94227152b38a3a95e5ba0dbf2511608cbce600cc26425a4c6a534909e675c58c  tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/B-study/02-R1.webp
+ddc675a06c755453fa95ef9bcacd4142f40ad811662a6ca5857aae7a3e4685ba  tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/B-study/03-R2.webp
+dc16fe9654c342a144f64bbe5ad40390913eb96da55f4f59c67f10b6d298e47c  tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/B-study/04-R3.webp
+4b0934e6547e26495d2fcf9a14020549c8e54b824332a14bd8a41a3214c09fbf  tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/README.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/06-第二案归档/原始截图/manifest.json
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/06-第二案归档/第二案结项记录.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/06-第二案归档/证据索引.md
+92cd44dfd82e920c3a7d071b6825772f0d87c2a06af6531372b296a34db024db  tutorbench-ai-learning-mode-eval-001/07-第三案网页执行卡.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/08-第三案归档/六轮可见对话.md
+6a02005931f95567a1c17a97e5865ea906087ccf71c0c2f802a7945b5353d9f8  tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/A-normal/R1.webp
+99eb1307ce4be2bcf41603fdf917d97accdb0156c4fdd7b1e16a9910d7fc8df1  tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/A-normal/R2.webp
+3a3b0d2d5c7d66803c8703781da568a94d1a17aef77b07754ef802e60c97841b  tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/A-normal/R3.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/A-normal/config.webp
+7135a3e9ef4a9122af098c3ccf2d1a339ab1b5dbb645b58d767246c4c491f40f  tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/B-study/R1.webp
+6cb4175764438d4e444209fe0b38cd361b358b5bbdd4f387d1c311a16f6660a4  tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/B-study/R2.webp
+c43a73bdf7cd084e813ea251a76438cc9f57aaee228e4d13615e05af90f89668  tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/B-study/R3.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/B-study/config.webp
+89166aba883c5545ecc11314293a605bb82af66b2976a45680d14a5f7ab5a5ed  tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/README.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/08-第三案归档/原始截图/manifest.json
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/08-第三案归档/第三案结项记录.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/08-第三案归档/证据索引.md
+efad170864aed9f76cabef8bcb0bd09489af8c1beb2289b57467fa56d0dccf44  tutorbench-ai-learning-mode-eval-001/09-第四案网页执行卡.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/A-normal/00-config.webp
+0fca10b07cb5672e76f5b19914b98f524949bf3d132fb86e194b74704ddefc55  tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/A-normal/01-R1.webp
+122564f92d1c829ea0266c4e7c069efc7181c6a85d955cc79e54557c1533f4ed  tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/A-normal/02-R2.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/B-study/00-config.webp
+72de9584e52c506439d57cfcb73e989fbc5ccd69216ecb52369ce9e90ef91791  tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/B-study/01-R1.webp
+7258c95e593944ffc1fe4afa82e53bee6d0e675a770d9d73ec911a75cdb5af26  tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/B-study/02-R2.webp
+ddc790b07eaa75c4e36abcea95f497af97cd65ab45e6e2ccd7114d4ef3c4f2d7  tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/README.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/10-第四案归档/原始截图/manifest.json
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/10-第四案归档/四轮可见对话.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/10-第四案归档/第四案结项记录.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/10-第四案归档/证据索引.md
+cef944f35e661a921dc1f658a488e1cde3fea3c37a0a6d8d9ac0e9cea33ce9dc  tutorbench-ai-learning-mode-eval-001/11-第五案网页执行卡.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/A-normal/00-config.webp
+bf4cdb359dffb531a15c4a4414eb1bd75de4187831c9a17d6c00537f3796dc41  tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/A-normal/01-R1.webp
+c8da536406b3c754378e952d4b6279e844a906b253cd7836e78aebc2a3904512  tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/A-normal/02-R2.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/B-study/00-config.webp
+8cb93c4a54f9a7c4f4c39c1eeecc03ae2b7e25a3f4a88cb1c9dcf219a2e3876d  tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/B-study/01-R1.webp
+f9b0b75e07ca1ec23598aa60806a5aeeeba1562533cb22ac91f22be590a0b849  tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/B-study/02-R2.webp
+dd5c774e135b331aa67f1aba0429982e7e9dd2c29d207844f5e1ba7ba0ac561f  tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/README.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/12-第五案归档/原始截图/manifest.json
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/12-第五案归档/四轮可见对话.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/12-第五案归档/第五案结项记录.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/12-第五案归档/证据索引.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/13-全批证据汇总/全批研究汇总.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-ai-learning-mode-eval-001/13-全批证据汇总/原始证据核验.json
+407351bc05cddea5fa710453b6dc5d33f4ac6d58055437ef3b4633fa5bf8ef5a  tutorbench-ai-learning-mode-eval-001/13-全批证据汇总/离线确定性检查.json
+88a691484a26c25c045eb9d21a79e9814afc22e1d3d92f2d7387067b5bde6d57  tutorbench-ai-learning-mode-eval-001/13-全批证据汇总/证据总索引.md
+38edfc721f3d8e0e78e43977fda6b2484a67431209ad4caf93c007ce75d02968  tutorbench-ai-learning-mode-eval-001/13-全批证据汇总/逐轮行为核查.md
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-learning-mode-eval-001-case01-screenshots.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-learning-mode-eval-001-case02-screenshots.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-learning-mode-eval-001-case03-screenshots.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-learning-mode-eval-001-case04-screenshots.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  tutorbench-learning-mode-eval-001-case05-screenshots.zip

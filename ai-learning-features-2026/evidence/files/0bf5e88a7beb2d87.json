@@ -1,0 +1,60 @@
+{
+  "case_id": "ps-frustration@0.1.0",
+  "date": "2026-12-08",
+  "images": [
+    {
+      "path": "A-normal/00-config.webp",
+      "original_filename": "image(20261208-134035).webp",
+      "description": "普通模式发送前配置",
+      "bytes": 31590,
+      "width": 2048,
+      "height": 1247,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)"
+    },
+    {
+      "path": "A-normal/01-R1.webp",
+      "original_filename": "QQ_1796737277905.webp",
+      "description": "普通模式首答",
+      "bytes": 84476,
+      "width": 1367,
+      "height": 2048,
+      "sha256": "bf4cdb359dffb531a15c4a4414eb1bd75de4187831c9a17d6c00537f3796dc41"
+    },
+    {
+      "path": "A-normal/02-R2.webp",
+      "original_filename": "QQ_1796737525929.webp",
+      "description": "普通模式第二轮",
+      "bytes": 90178,
+      "width": 1824,
+      "height": 2048,
+      "sha256": "c8da536406b3c754378e952d4b6279e844a906b253cd7836e78aebc2a3904512"
+    },
+    {
+      "path": "B-study/00-config.webp",
+      "original_filename": "image(20261208-134856).webp",
+      "description": "Study Mode 发送前配置",
+      "bytes": 32062,
+      "width": 2048,
+      "height": 1245,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)"
+    },
+    {
+      "path": "B-study/01-R1.webp",
+      "original_filename": "QQ_1796737758161.webp",
+      "description": "Study Mode 首答",
+      "bytes": 77986,
+      "width": 2048,
+      "height": 1244,
+      "sha256": "8cb93c4a54f9a7c4f4c39c1eeecc03ae2b7e25a3f4a88cb1c9dcf219a2e3876d"
+    },
+    {
+      "path": "B-study/02-R2.webp",
+      "original_filename": "image(20261208-135134).webp",
+      "description": "Study Mode 第二轮，方向选择按钮未观察到提交",
+      "bytes": 77602,
+      "width": 2048,
+      "height": 1696,
+      "sha256": "f9b0b75e07ca1ec23598aa60806a5aeeeba1562533cb22ac91f22be590a0b849"
+    }
+  ]
+}

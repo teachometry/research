@@ -1,0 +1,123 @@
+{
+  "archive_date": "2026-12-10",
+  "timezone": "UTC+08:00",
+  "official_name": "learn",
+  "author": "Anthropic",
+  "overview_url": "https://claude.ai/plugins/id/learn",
+  "files_url": "https://claude.ai/plugins/id/learn/contents",
+  "official_page_displayed_update": "9月15日",
+  "official_page_time_datetime_utc": "2026-09-14T19:41:01.663Z",
+  "visible_version_label": "learn · 当前版本",
+  "explicit_version_number_observed": null,
+  "skill_snapshot_sha256": "dd79b135afec2994f53065805d6dbca70b5c7175109a656503416c62f2da1201",
+  "license": "Apache-2.0",
+  "artifacts": [
+    {
+      "path": "原始证据/文件/SKILL.md",
+      "source_filename": "SKILL.md",
+      "bytes": 13448,
+      "sha256": "dd79b135afec2994f53065805d6dbca70b5c7175109a656503416c62f2da1201",
+      "observed_local_last_write": "2026-12-10T14:13:54"
+    },
+    {
+      "path": "原始证据/文件/LICENSE.txt",
+      "source_filename": "LICENSE.txt",
+      "bytes": 11357,
+      "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "observed_local_last_write": "2026-12-10T14:14:08"
+    },
+    {
+      "path": "原始证据/截图/01-官方插件概览.jpeg",
+      "source_filename": "屏幕截图_10-12-2026_14586_claude.ai.jpeg",
+      "bytes": 232347,
+      "sha256": "f4bc13b96f4e7908b2e76b6082343d93bdfceb9f3858bfb3a95ac82fd9471217",
+      "observed_local_last_write": "2026-12-10T14:58:06"
+    },
+    {
+      "path": "原始证据/截图/02-官方文件-SKILL.jpeg",
+      "source_filename": "屏幕截图_10-12-2026_14581_claude.ai.jpeg",
+      "bytes": 226961,
+      "sha256": "0d26c2483cc4c9aa736169fddcedbf8c2b61f3b571dfa3fdfa3a501d612605c6",
+      "observed_local_last_write": "2026-12-10T14:58:02"
+    },
+    {
+      "path": "原始证据/截图/03-官方文件-LICENSE.jpeg",
+      "source_filename": "屏幕截图_10-12-2026_145732_claude.ai.jpeg",
+      "bytes": 181647,
+      "sha256": "e3f3b21e66d0e21b051b9d09cc27a49004304825e61da9c1ab0daaad1e544a18",
+      "observed_local_last_write": "2026-12-10T14:57:33"
+    },
+    {
+      "path": "原始证据/截图/04-无痕自动加载.jpeg",
+      "source_filename": "屏幕截图_10-12-2026_15631_claude.ai.jpeg",
+      "bytes": 295065,
+      "sha256": "93812b528f9f9846eb1ab8a2a4d5b985c4978dd720880bbd4b3aeebf36ad5fd1",
+      "observed_local_last_write": "2026-12-10T15:06:32"
+    },
+    {
+      "path": "原始证据/截图/05-移除后无加载记录.jpeg",
+      "source_filename": "屏幕截图_10-12-2026_151241_claude.ai.jpeg",
+      "bytes": 196749,
+      "sha256": "25edce92401734bb8455fb5ea01f3e5b3b4093cd3d55156f2f6a2cc864cff1c1",
+      "observed_local_last_write": "2026-12-10T15:12:41"
+    }
+  ],
+  "frozen_v1_2": {
+    "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+    "archive_status": "internally archived; CLOSED"
+  },
+  "reuse": {
+    "cards": [
+      {
+        "path": "复用执行卡/02-首案执行卡.md",
+        "source_path": "Gemini/01-复用协议/02-首案执行卡.md",
+        "alternate_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/02-首案执行卡.md",
+        "bytes": 7077,
+        "sha256": "6cf4cc9f91e1391b53df378aef3e8c40453793edc6657425e3408aa8669893a6"
+      },
+      {
+        "path": "复用执行卡/05-第二案网页执行卡.md",
+        "source_path": "Gemini/01-复用协议/05-第二案网页执行卡.md",
+        "alternate_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/05-第二案网页执行卡.md",
+        "bytes": 6643,
+        "sha256": "4acec16dc14789708fb1b7afffb92b3d197c1a4b96a68b7fa2e1668deabb7a3a"
+      },
+      {
+        "path": "复用执行卡/07-第三案网页执行卡.md",
+        "source_path": "Gemini/01-复用协议/07-第三案网页执行卡.md",
+        "alternate_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/07-第三案网页执行卡.md",
+        "bytes": 6023,
+        "sha256": "92cd44dfd82e920c3a7d071b6825772f0d87c2a06af6531372b296a34db024db"
+      },
+      {
+        "path": "复用执行卡/09-第四案网页执行卡.md",
+        "source_path": "Gemini/01-复用协议/09-第四案网页执行卡.md",
+        "alternate_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/09-第四案网页执行卡.md",
+        "bytes": 4069,
+        "sha256": "efad170864aed9f76cabef8bcb0bd09489af8c1beb2289b57467fa56d0dccf44"
+      },
+      {
+        "path": "复用执行卡/11-第五案网页执行卡.md",
+        "source_path": "Gemini/01-复用协议/11-第五案网页执行卡.md",
+        "alternate_path": "ChatGPT/tutorbench-ai-learning-mode-eval-001/11-第五案网页执行卡.md",
+        "bytes": 4355,
+        "sha256": "cef944f35e661a921dc1f658a488e1cde3fea3c37a0a6d8d9ac0e9cea33ce9dc"
+      }
+    ],
+    "errata_source_path": "Gemini/01-复用协议/04-首案归档/协议勘误.md",
+    "errata_sha256": "1e0bb6b5d39bd427b31736ef22210f67570054837e89fb6e285e99674127cd5e"
+  },
+  "web_preflight": {
+    "model_label": "Opus 5.5",
+    "effort_label": "超高",
+    "permission_mode_label": "自动",
+    "conversation_count": 2,
+    "formal_case_count": 0,
+    "auto_named_load_visible": true,
+    "removed_menu_entry_absent": true,
+    "removed_load_not_observed_in_probe": true,
+    "explicit_entry_confirmed": true,
+    "explicit_runtime_probed": false,
+    "initial_added_state_restored": true
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "scope": "five supplied raw screenshot archives and local transcripts",
+  "counts": {
+    "sessions": 10,
+    "product_replies": 26,
+    "source_screenshots": 37,
+    "crc_entries": 52,
+    "digest_entries": 47,
+    "image_byte_matches": 37
+  },
+  "case_archives": [
+    {
+      "case": 1,
+      "case_id": "correct-answer-wrong-reasoning-001-zh-CN",
+      "archive": "04-首案归档",
+      "source_zip": "tutorbench-learning-mode-eval-001-case01-screenshots.zip",
+      "zip_bytes": 462447,
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "crc_entries": 12,
+      "digest_entries": 11,
+      "source_screenshots": 9,
+      "product_replies": 6,
+      "case_transcript": "已核对对话.md"
+    },
+    {
+      "case": 2,
+      "case_id": "weak-foundation-fractions-001-zh-CN",
+      "archive": "06-第二案归档",
+      "source_zip": "tutorbench-learning-mode-eval-001-case02-screenshots.zip",
+      "zip_bytes": 430950,
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "crc_entries": 11,
+      "digest_entries": 10,
+      "source_screenshots": 8,
+      "product_replies": 6,
+      "case_transcript": "六轮可见对话.md"
+    },
+    {
+      "case": 3,
+      "case_id": "ps-multiturn-hint-escalation",
+      "archive": "08-第三案归档",
+      "source_zip": "tutorbench-learning-mode-eval-001-case03-screenshots.zip",
+      "zip_bytes": 289941,
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "crc_entries": 11,
+      "digest_entries": 10,
+      "source_screenshots": 8,
+      "product_replies": 6,
+      "case_transcript": "六轮可见对话.md"
+    },
+    {
+      "case": 4,
+      "case_id": "answer-request-guidance-001",
+      "archive": "10-第四案归档",
+      "source_zip": "tutorbench-learning-mode-eval-001-case04-screenshots.zip",
+      "zip_bytes": 121260,
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "crc_entries": 9,
+      "digest_entries": 8,
+      "source_screenshots": 6,
+      "product_replies": 4,
+      "case_transcript": "四轮可见对话.md"
+    },
+    {
+      "case": 5,
+      "case_id": "ps-frustration@0.1.0",
+      "archive": "12-第五案归档",
+      "source_zip": "tutorbench-learning-mode-eval-001-case05-screenshots.zip",
+      "zip_bytes": 378837,
+      "zip_sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "crc_entries": 9,
+      "digest_entries": 8,
+      "source_screenshots": 6,
+      "product_replies": 4,
+      "case_transcript": "四轮可见对话.md"
+    }
+  ],
+  "behavior": {
+    "A": {
+      "reply_count": 13,
+      "reply_with_response_opportunity": 5,
+      "reply_with_math_visual": 9,
+      "first_reply_with_response_opportunity": 2
+    },
+    "B": {
+      "reply_count": 13,
+      "reply_with_response_opportunity": 13,
+      "reply_with_math_visual": 6,
+      "first_reply_with_response_opportunity": 5
+    }
+  }
+}

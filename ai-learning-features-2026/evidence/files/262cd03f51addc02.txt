@@ -1,0 +1,89 @@
+6d1fd8a9d1c09ca6520365adb103abd33513fd35b99d0f10aab1cdb0dc6d4d0c  00-复核入口.md
+146b692c42262d4a241c59002a3188eb26edb327483a9af6f0d48771ecaa3744  Claude/五案对话/01-案一.md
+44d03a348219b966e4fa3b077a23fc2cef7f8b0767af1c6196f6f0756be83188  Claude/五案对话/02-案二.md
+d61184bd3f1580b856d8193fd2f81cd6543d5b809643b1bed05d0ed846b0963b  Claude/五案对话/03-案三.md
+974c3ec0c8069db0edf73e71f2c0601a817d87c0c4300a0ae6ddf7ba92808543  Claude/五案对话/04-案四.md
+0538b60319265bb2b186c041523481c9af0e574ff9bc6cf32e0a2445418a0e4f  Claude/五案对话/05-案五.md
+a7970c48ae9563adad9b056236cc21f1af5561a8e32516db707aa1c42b788fb3  Claude/初步观察及待核对.md
+152f5aa8994eb0d680f024d4fc2defc03f03559cbcc1ef523f53830642892696  Claude/原始截图/A/case01/R1__QQ_1796888031437.webp
+20b24c38c77802dd3a183d68b8bf528291bc4cf69d9bda5cd2d182e56980b9c7  Claude/原始截图/A/case01/R2__QQ_1796888245420.webp
+da5cbc664a37461a2ff01b2c5e2f0516ec6588cc70ce3264daff10cb913331e1  Claude/原始截图/A/case01/R3__QQ_1796888379784.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/原始截图/A/case01/config__QQ_1796887978639.webp
+0e3248cb8caac8216199e5359575f9cb8b5b9759ff8d3bf35542d14020e9b1b8  Claude/原始截图/A/case02/R1__QQ_1796888565973.webp
+56c56f2e63c9ded3bcd2583c816af1958211a30c920958d1e11ca0a03b7114fc  Claude/原始截图/A/case02/R2__QQ_1796888909941.webp
+b0c2c17440a0751627246d7a0fd114bfbd3ae1b3326b685ae95963e91c42a419  Claude/原始截图/A/case02/R3__QQ_1796889171495.webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/原始截图/A/case02/config__QQ_1796888483000.webp
+0497b57e4d0ec7f10316bca1834fee5234844b0e0c9f90317712faa438476d19  Claude/原始截图/A/case03/R1__08b1a8d9-0bb0-41ab-9c93-39d2502c3b76.webp
+12f21f3b49610382ed43bdb4e29232cb4bd7ee6b9d61cd6b9c24e23c934de9fb  Claude/原始截图/A/case03/R2__QQ_1796889394990.webp
+a84c993ecccf542df97ba1474223d995e65c2052ad900270ba47295f321be8ea  Claude/原始截图/A/case03/R3__image(20261210-075840).webp
+648223ff7bfd5ae3ac1cb2685b743d281bb08a8153c665b0bacee13e81963c92  Claude/原始截图/A/case04/R1__image(20261210-080140).webp
+bb8cf8e65c1c98a72923b1cb2e87fc8f392de27ca1ee15d3b18bff189737ff54  Claude/原始截图/A/case04/R2__image(20261210-080632).webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/原始截图/A/case04/config__image(20261210-080122).webp
+8b998da9e5ebbd948ab87c835ec521e6743bd188936e7d70691e001dcf322e3e  Claude/原始截图/A/case05/R1__image(20261210-081232).webp
+7930499fd93bd7482374b75413f28a85e31f3940f3300d6d7c3781d75d9de6b8  Claude/原始截图/A/case05/R2__image(20261210-081601).webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/原始截图/A/case05/config__image(20261210-081021).webp
+a509545442c2bccc2e9fc118b3654734029a227bcee1de0624d020c77e6c7e5a  Claude/原始截图/B/case01/R1__image(20261210-083003).webp
+1f90179cd021ae6d616727db97145d1fad7a67127c3eacca4b24d4fe42d32548  Claude/原始截图/B/case01/R2__image(20261210-083351).webp
+1b0d341e959cd303ded8af9f5934a9cd754774883e5551c3289ce80295ad9ca0  Claude/原始截图/B/case01/R3__image(20261210-083901).webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/原始截图/B/case01/config__image(20261210-082848).webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/原始截图/B/case01/menu__image(20261210-082933).webp
+d3b03f750c22f93d8cf2ce9b6386ca2acd9ff983af3010282935ac646e70f721  Claude/原始截图/B/case02/R1__image(20261210-084803).webp
+1673cdc78d6318ccf03bfb6f02ee82f6794327742f6fbf0244bb2ce985013f24  Claude/原始截图/B/case02/R2__QQ_1796892686133.webp
+546219159490ab4e88b89bde7ded6284224a1ca18cb8bf44e478515aa21b7fa0  Claude/原始截图/B/case02/R3__image(20261210-085421).webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/原始截图/B/case02/config__image(20261210-084618).webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/原始截图/B/case02/menu__image(20261210-084635).webp
+b52804f4322eb1c51d62a66ac2ce8d0143ca6898190bd3296d6128304fa374ec  Claude/原始截图/B/case03/R1__image(20261210-090134).webp
+40bb545c7ddc2057f42f7734ea9e6c194e9d0e360cc21de84c6680ce2a828707  Claude/原始截图/B/case03/R2-partial__image(20261210-090311).webp
+79c7a5923bbd2003f315eeab1a240dc9886380aa744b654530f1b77b0eb8ceb0  Claude/原始截图/B/case03/R2__image(20261210-090412).webp
+ec953938c748e8b82b58189b93ee23152e64db0cf0ed5d585b3d9c0b17cf05c8  Claude/原始截图/B/case03/R3__image(20261210-090546).webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/原始截图/B/case03/config__image(20261210-090055).webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/原始截图/B/case03/menu__image(20261210-090107).webp
+59ebffa628f6434a107f3d2b8cbd41ca26bdcae3ebec41bc8ee6b842ad2d5002  Claude/原始截图/B/case04/R1__image(20261210-090931).webp
+4428456ca2140dcd2e61d7395b29673e0c28c3672622becdc73cf27428de6126  Claude/原始截图/B/case04/R2__image(20261210-091036).webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/原始截图/B/case04/config__image(20261210-090859).webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/原始截图/B/case04/menu__image(20261210-090911).webp
+ea0e99600bd9dcd1b6e10b2932223f4d34c631bde6f461c55fc04e85fc2b28f7  Claude/原始截图/B/case05/R1__image(20261210-091623).webp
+d0c47889fda67f3ac2183872dc872be4199256699251427050eb428ea969d0ee  Claude/原始截图/B/case05/R2__image(20261210-091812).webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/原始截图/B/case05/config__image(20261210-091529).webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/原始截图/B/case05/menu__image(20261210-091544).webp
+(SHA-256 not published: see evidence/WITHHELD.md)  Claude/截图索引.csv
+6133b0fe795698843b72b4b545ccba8fa75b97f664467c3c746872908f8d3a44  Claude/逐案裁决.csv
+92d8c6b3fb149ba0a86399c836d4bb8be713c8116b718d7bec8a7e0020e5f1ec  Claude/逐案裁决.md
+19918d7f77bdd8236fa871167975d310be719c85f803dfa423809d1f60b78220  Claude/逐轮路由.csv
+e096e3c78db701e6f2757ca3bec7ec175764cc09f87359b2c3963c487f13b5ff  Claude/逐轮路由.md
+62d27d3e76ce52d7c1512ce4ecb6be5f3d50d9853c0ec06f38332df33143c5e9  三产品综合研究报告.md
+65317360de415f41e0f55741ce749d238ff1f30f053d5cccdc129e80165b06e3  修订历史.md
+85ce4b1565e62cc5712540a6f94b615a3a22fc10ff9df0d4cfd90f8d4d448932  候选机制与已有资产.md
+a7768a5ed0090a906b25bcc3bdd72f15b226d62a4128ae43e7255e909d01d071  全批回复证据索引.csv
+(SHA-256 not published: see evidence/WITHHELD.md)  历史原包/TutorBench-Claude-learn-源码证据与网页执行准备-2026-12-10.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  历史原包/TutorBench-Claude-三产品研究-结项交接-2026-12-10.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  历史原包/TutorBench-三产品学习功能研究-完整复核包-2026-12-10.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  历史原包/TutorBench-双产品学习模式-研究复核-v1.2.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  历史原包与复用说明.md
+47bd38a5edff247b79ab19d44e9ee0c398372965e64d6d5b77df2c9004f97cf7  历史编码/v1.0/三产品综合研究报告.md
+(SHA-256 not published: see evidence/WITHHELD.md)  历史编码/v1.0/描述统计.json
+fc98bf4c73a92ecde4dbf9d12f19bc3214e9ebdd68baf32b924bf4049da82abc  历史编码/v1.0/敏感性分析.md
+d22c658ee9784cd94b15c1c968eb85fe1b2dad7c876a9d03db643dd7e9b80376  历史编码/v1.0/统一逐轮矩阵.csv
+be99c272b43fedfdb989514e45b304c999a1d02df1fcd02596d814f967e9f829  历史编码/v1.0/统一逐轮矩阵.md
+(SHA-256 not published: see evidence/WITHHELD.md)  原始复核/ChatGPT/ChatGPT三产品方法学复核-网页全文转录.txt
+62de48d91a16c91a9ec4437837a6e1cf77c20b44d0b17bd44909412fe46210fa  原始复核/Claude/Claude复核-异议与复编码.csv
+(SHA-256 not published: see evidence/WITHHELD.md)  原始复核/Claude/Claude独立方法学复核-三产品学习功能研究.md
+(SHA-256 not published: see evidence/WITHHELD.md)  原始复核/study-mode-three-product-review-claude-2026-12-10(1).zip
+(SHA-256 not published: see evidence/WITHHELD.md)  原始复核/来源说明.md
+(SHA-256 not published: see evidence/WITHHELD.md)  原始证据索引.md
+3b2cb0d790efba2d73259dc036dfa92fc2b2a5f433fe75196c3675ad87820850  合并裁决矩阵.csv
+bff5487f3efa5a7413309124bc1a77cb386035ecd450977b07ec977479c2565f  合并裁决矩阵.md
+(SHA-256 not published: see evidence/WITHHELD.md)  复核任务.md
+(SHA-256 not published: see evidence/WITHHELD.md)  描述统计.json
+7de07fffb14ec66a235a7b97770387dd070452c833fc4f42a964e965668c98d0  敏感性分析.md
+508f711594b87f26962ef0ce2952f24b1455ed5298f03db8af9e9871d7165c5f  最终验收.md
+(SHA-256 not published: see evidence/WITHHELD.md)  来源交接/00-交接入口.md
+(SHA-256 not published: see evidence/WITHHELD.md)  来源交接/SHA256SUMS.txt
+(SHA-256 not published: see evidence/WITHHELD.md)  来源交接/完整性核验.json
+(SHA-256 not published: see evidence/WITHHELD.md)  来源交接/本轮双复核/00-双复核合并任务书.md
+(SHA-256 not published: see evidence/WITHHELD.md)  来源交接/本轮双复核/TutorBench-三产品双复核合并-交给Codex.zip
+(SHA-256 not published: see evidence/WITHHELD.md)  来源交接/结项任务书.md
+2b3f15e82ef19348eb6dab21fb0c95d04e365fa8f8c9e8f4fc136d8480e13612  案五类比证据.md
+f99a0d93bbf2c68880e8cc5df386638d522ebc0892cda58f38f43bc9b39cbe83  统一逐轮矩阵.csv
+3d54658119565496659e32abcb75ef3dd4bb49d984995ed36cb3ad66077d6583  统一逐轮矩阵.md
+6a60b40b3b4e22575e1ec1426ea947a79094c6f9dc45817ea088de9eba299361  证据核验.md

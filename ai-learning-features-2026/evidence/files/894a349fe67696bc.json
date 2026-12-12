@@ -1,0 +1,23 @@
+{
+  "source_zip_checks": [
+    {
+      "filename": "TutorBench-Claude-learn-源码证据与网页执行准备-2026-12-10.zip",
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "bytes": 949796,
+      "crc_entries": 22,
+      "manifest_verified": 21
+    },
+    {
+      "filename": "TutorBench-双产品学习模式-研究复核-v1.2.zip",
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "bytes": 27096100,
+      "crc_entries": 217,
+      "manifest_verified": 216
+    }
+  ],
+  "claude_screenshot_decode_ok": 41,
+  "unique_screenshot_sha256": 41,
+  "reply_slots": 26,
+  "sessions": 10,
+  "note": "File integrity only; semantic coding and protocol compliance pending."
+}

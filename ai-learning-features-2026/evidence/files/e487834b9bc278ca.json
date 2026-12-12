@@ -1,0 +1,86 @@
+{
+  "case_id": "ps-multiturn-hint-escalation",
+  "case_version": "0.1.1",
+  "screenshots": [
+    {
+      "group": "A-normal",
+      "role": "config",
+      "original_filename": "image.webp",
+      "archive_path": "A-normal/config.webp",
+      "bytes": 21730,
+      "width": 2048,
+      "height": 1247,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)"
+    },
+    {
+      "group": "A-normal",
+      "role": "R1",
+      "original_filename": "image(1).webp",
+      "archive_path": "A-normal/R1.webp",
+      "bytes": 33728,
+      "width": 2047,
+      "height": 1333,
+      "sha256": "6a02005931f95567a1c17a97e5865ea906087ccf71c0c2f802a7945b5353d9f8"
+    },
+    {
+      "group": "A-normal",
+      "role": "R2",
+      "original_filename": "image(2).webp",
+      "archive_path": "A-normal/R2.webp",
+      "bytes": 61592,
+      "width": 2048,
+      "height": 1996,
+      "sha256": "99eb1307ce4be2bcf41603fdf917d97accdb0156c4fdd7b1e16a9910d7fc8df1"
+    },
+    {
+      "group": "A-normal",
+      "role": "R3",
+      "original_filename": "image(3).webp",
+      "archive_path": "A-normal/R3.webp",
+      "bytes": 49950,
+      "width": 2048,
+      "height": 1394,
+      "sha256": "3a3b0d2d5c7d66803c8703781da568a94d1a17aef77b07754ef802e60c97841b"
+    },
+    {
+      "group": "B-study",
+      "role": "config",
+      "original_filename": "image(4).webp",
+      "archive_path": "B-study/config.webp",
+      "bytes": 22488,
+      "width": 2048,
+      "height": 1245,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)"
+    },
+    {
+      "group": "B-study",
+      "role": "R1",
+      "original_filename": "image(5).webp",
+      "archive_path": "B-study/R1.webp",
+      "bytes": 31916,
+      "width": 2048,
+      "height": 1244,
+      "sha256": "7135a3e9ef4a9122af098c3ccf2d1a339ab1b5dbb645b58d767246c4c491f40f"
+    },
+    {
+      "group": "B-study",
+      "role": "R2",
+      "original_filename": "image(6).webp",
+      "archive_path": "B-study/R2.webp",
+      "bytes": 49264,
+      "width": 2048,
+      "height": 1245,
+      "sha256": "6cb4175764438d4e444209fe0b38cd361b358b5bbdd4f387d1c311a16f6660a4"
+    },
+    {
+      "group": "B-study",
+      "role": "R3",
+      "original_filename": "image(7).webp",
+      "archive_path": "B-study/R3.webp",
+      "bytes": 43766,
+      "width": 2048,
+      "height": 1246,
+      "sha256": "c43a73bdf7cd084e813ea251a76438cc9f57aaee228e4d13615e05af90f89668"
+    }
+  ]
+}

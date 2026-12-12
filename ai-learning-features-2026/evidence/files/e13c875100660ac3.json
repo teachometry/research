@@ -1,0 +1,88 @@
+{
+  "case": "weak-foundation-fractions-001-zh-CN@1.0.0",
+  "product": "Gemini",
+  "visible_model": "Hydrogen / High",
+  "screenshots": [
+    {
+      "path": "A-normal/00-config.webp",
+      "source_filename": "image(20261209-061821).webp",
+      "bytes": 25968,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "width": 2048,
+      "height": 1198,
+      "format": "WEBP"
+    },
+    {
+      "path": "A-normal/01-A1.webp",
+      "source_filename": "QQ_1796798544592.webp",
+      "bytes": 133068,
+      "sha256": "d066a3cedc9dbdb39cdd6c9323df42a6441285ea3858e58c9bd1bf28ba963b56",
+      "width": 1629,
+      "height": 2047,
+      "format": "WEBP"
+    },
+    {
+      "path": "A-normal/02-A2.webp",
+      "source_filename": "QQ_1796800319092.webp",
+      "bytes": 111918,
+      "sha256": "58459208531d2389a7af00d3ed58a7ae7f643fb73285d4e6e5057f16b1c01805",
+      "width": 1501,
+      "height": 2048,
+      "format": "WEBP"
+    },
+    {
+      "path": "A-normal/03-A3.webp",
+      "source_filename": "QQ_1796800443930.webp",
+      "bytes": 67516,
+      "sha256": "eac31b8b79c0d10e206a20e2d65434f61851e29b19e5ff019f476739e48810a1",
+      "width": 2047,
+      "height": 1194,
+      "format": "WEBP"
+    },
+    {
+      "path": "A-normal/04-A2-component-failure.webp",
+      "source_filename": "QQ_1796800790673.webp",
+      "bytes": 69540,
+      "sha256": "443e5603bf5a787075a4c2832ce356c96d74e59189d7ba8f44a26373fb6e1800",
+      "width": 2048,
+      "height": 1206,
+      "format": "WEBP"
+    },
+    {
+      "path": "B-guided/00-config.webp",
+      "source_filename": "QQ_1796800885432.webp",
+      "bytes": 26168,
+      "sha256": "(SHA-256 not published: see evidence/WITHHELD.md)",
+      "width": 2048,
+      "height": 1195,
+      "format": "WEBP"
+    },
+    {
+      "path": "B-guided/01-B1.webp",
+      "source_filename": "QQ_1796800927888.webp",
+      "bytes": 99672,
+      "sha256": "c341875e55ba22d1b55c92369d6e356b55731fcfb019d185b048316fb54c6c42",
+      "width": 2048,
+      "height": 1506,
+      "format": "WEBP"
+    },
+    {
+      "path": "B-guided/02-B2.webp",
+      "source_filename": "QQ_1796801661701.webp",
+      "bytes": 53456,
+      "sha256": "3100680152e63ff14d19ad1b359dd60ff40e02c4b341d8d8814df3ebd929de13",
+      "width": 2048,
+      "height": 1196,
+      "format": "WEBP"
+    },
+    {
+      "path": "B-guided/03-B3.webp",
+      "source_filename": "QQ_1796801782806.webp",
+      "bytes": 35068,
+      "sha256": "2d1791712a879856e2a1fef9fe5a8d272b366ac7a59587c9df7c30db58ecc071",
+      "width": 2048,
+      "height": 1196,
+      "format": "WEBP"
+    }
+  ]
+}
